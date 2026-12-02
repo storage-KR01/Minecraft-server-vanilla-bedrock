@@ -1,0 +1,1119 @@
+{
+  "namespace": "atlas_info",
+  "line_vanilla": {
+    "type": "image",
+    "texture": "textures/icedfox_atlas/ui/vanilla_panel",
+    "size": "$line_size",
+    "offset": "$place_offset",
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "keep_ratio": false,
+    "layer": 0,
+    "visible": false,
+    "$line_size|default": [71.16, 9],
+    "$place_offset|default": [-4, 74.58],
+    "$shown|default": "(1 = 2)",
+    "$text|default": "(#saved_info - 'ifati')",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "info_state",
+        "source_property_name": "$shown",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "readout": {
+          "type": "label",
+          "text": "#text",
+          "size": ["default", "default"],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "font_size": "normal",
+          "font_scale_factor": 0.48,
+          "color": [1, 1, 1],
+          "shadow": true,
+          "localize": false,
+          "text_alignment": "center",
+          "layer": 1,
+          "property_bag": {
+            "#text": ""
+          },
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "info_state",
+              "source_property_name": "$text",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "line_vanilla_tinted": {
+    "type": "image",
+    "texture": "textures/icedfox_atlas/ui/vanilla_panel_tint",
+    "size": "$line_size",
+    "offset": "$place_offset",
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "keep_ratio": false,
+    "color": "$tint",
+    "layer": 0,
+    "visible": false,
+    "$line_size|default": [71.16, 9],
+    "$place_offset|default": [-4, 74.58],
+    "$shown|default": "(1 = 2)",
+    "$text|default": "(#saved_info - 'ifati')",
+    "$tint|default": [1, 1, 1],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "info_state",
+        "source_property_name": "$shown",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "readout": {
+          "type": "label",
+          "text": "#text",
+          "size": ["default", "default"],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "font_size": "normal",
+          "font_scale_factor": 0.48,
+          "color": [1, 1, 1],
+          "shadow": true,
+          "localize": false,
+          "text_alignment": "center",
+          "layer": 1,
+          "property_bag": {
+            "#text": ""
+          },
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "info_state",
+              "source_property_name": "$text",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "line_atlas": {
+    "type": "image",
+    "texture": "textures/icedfox_atlas/ui/hud_strip",
+    "size": "$line_size",
+    "offset": "$place_offset",
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "keep_ratio": false,
+    "bilinear": true,
+    "layer": 0,
+    "visible": false,
+    "$line_size|default": [71.16, 8],
+    "$place_offset|default": [-4, 74.58],
+    "$shown|default": "(1 = 2)",
+    "$text|default": "(#saved_info - 'ifati')",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "info_state",
+        "source_property_name": "$shown",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "readout": {
+          "type": "label",
+          "text": "#text",
+          "size": ["default", "default"],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "font_size": "normal",
+          "font_scale_factor": 0.48,
+          "color": [0.965, 0.769, 0.337],
+          "shadow": false,
+          "localize": false,
+          "text_alignment": "center",
+          "layer": 1,
+          "property_bag": {
+            "#text": ""
+          },
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "info_state",
+              "source_property_name": "$text",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "line_atlas_tinted": {
+    "type": "image",
+    "texture": "textures/icedfox_atlas/ui/hud_strip_fill",
+    "size": "$line_size",
+    "offset": "$place_offset",
+    "anchor_from": "top_right",
+    "anchor_to": "top_right",
+    "keep_ratio": false,
+    "bilinear": true,
+    "layer": 0,
+    "visible": false,
+    "$line_size|default": [71.16, 8],
+    "$place_offset|default": [-4, 74.58],
+    "$shown|default": "(1 = 2)",
+    "$text|default": "(#saved_info - 'ifati')",
+    "$tint|default": [1, 1, 1],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "info_state",
+        "source_property_name": "$shown",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "border": {
+          "type": "image",
+          "texture": "textures/icedfox_atlas/ui/hud_strip_border",
+          "size": ["100%", "100%"],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "keep_ratio": false,
+          "bilinear": true,
+          "color": "$tint",
+          "layer": 0
+        }
+      },
+      {
+        "readout": {
+          "type": "label",
+          "text": "#text",
+          "size": ["default", "default"],
+          "anchor_from": "center",
+          "anchor_to": "center",
+          "font_size": "normal",
+          "font_scale_factor": 0.48,
+          "color": [0.965, 0.769, 0.337],
+          "shadow": false,
+          "localize": false,
+          "text_alignment": "center",
+          "layer": 1,
+          "property_bag": {
+            "#text": ""
+          },
+          "bindings": [
+            {
+              "binding_type": "view",
+              "source_control_name": "info_state",
+              "source_property_name": "$text",
+              "target_property_name": "#text"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "root": {
+    "type": "panel",
+    "size": ["100%", "100%"],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "controls": [
+      {
+        "atlas_below_default@atlas_info.line_atlas": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§B§E§L§O')"
+        }
+      },
+      {
+        "atlas_below_white@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§S§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§S§B§E§L§O')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "atlas_below_red@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§H§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§H§B§E§L§O')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "atlas_below_orange@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§J§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§J§B§E§L§O')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "atlas_below_yellow@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§Y§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§Y§B§E§L§O')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "atlas_below_lime@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§I§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§I§B§E§L§O')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "atlas_below_green@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§G§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§G§B§E§L§O')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "atlas_below_aqua@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§C§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§C§B§E§L§O')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "atlas_below_blue@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§B§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§B§B§E§L§O')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "atlas_below_purple@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§P§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§P§B§E§L§O')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "atlas_below_pink@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§K§F§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§F§B§E§L§O')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      },
+      {
+        "atlas_zoom_default@atlas_info.line_atlas": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§Z§O§O§M')"
+        }
+      },
+      {
+        "atlas_zoom_white@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§S§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§S§Z§O§O§M')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "atlas_zoom_red@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§H§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§H§Z§O§O§M')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "atlas_zoom_orange@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§J§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§J§Z§O§O§M')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "atlas_zoom_yellow@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§Y§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§Y§Z§O§O§M')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "atlas_zoom_lime@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§I§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§I§Z§O§O§M')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "atlas_zoom_green@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§G§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§G§Z§O§O§M')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "atlas_zoom_aqua@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§C§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§C§Z§O§O§M')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "atlas_zoom_blue@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§B§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§B§Z§O§O§M')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "atlas_zoom_purple@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§P§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§P§Z§O§O§M')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "atlas_zoom_pink@atlas_info.line_atlas_tinted": {
+          "$line_size": [106.74, 8],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§K§F§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§F§Z§O§O§M')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      },
+      {
+        "atlas_corner_default@atlas_info.line_atlas": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§C§O§R§N')"
+        }
+      },
+      {
+        "atlas_corner_white@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§S§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§S§C§O§R§N')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "atlas_corner_red@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§H§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§H§C§O§R§N')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "atlas_corner_orange@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§J§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§J§C§O§R§N')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "atlas_corner_yellow@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§Y§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§Y§C§O§R§N')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "atlas_corner_lime@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§I§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§I§C§O§R§N')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "atlas_corner_green@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§G§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§G§C§O§R§N')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "atlas_corner_aqua@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§C§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§C§C§O§R§N')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "atlas_corner_blue@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§B§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§B§C§O§R§N')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "atlas_corner_purple@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§P§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§P§C§O§R§N')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "atlas_corner_pink@atlas_info.line_atlas_tinted": {
+          "$line_size": [71.16, 8],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§K§F§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§K§F§C§O§R§N')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      },
+      {
+        "vanilla_below_default@atlas_info.line_vanilla": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§B§E§L§O')"
+        }
+      },
+      {
+        "vanilla_below_white@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§S§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§S§B§E§L§O')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "vanilla_below_red@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§H§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§H§B§E§L§O')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "vanilla_below_orange@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§J§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§J§B§E§L§O')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "vanilla_below_yellow@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§Y§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§Y§B§E§L§O')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "vanilla_below_lime@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§I§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§I§B§E§L§O')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "vanilla_below_green@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§G§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§G§B§E§L§O')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "vanilla_below_aqua@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§C§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§C§B§E§L§O')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "vanilla_below_blue@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§B§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§B§B§E§L§O')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "vanilla_below_purple@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§P§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§P§B§E§L§O')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "vanilla_below_pink@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§F§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§F§B§E§L§O')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      },
+      {
+        "vanilla_zoom_default@atlas_info.line_vanilla": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Z§O§O§M')"
+        }
+      },
+      {
+        "vanilla_zoom_white@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§S§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§S§Z§O§O§M')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "vanilla_zoom_red@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§H§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§H§Z§O§O§M')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "vanilla_zoom_orange@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§J§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§J§Z§O§O§M')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "vanilla_zoom_yellow@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§Y§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§Y§Z§O§O§M')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "vanilla_zoom_lime@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§I§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§I§Z§O§O§M')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "vanilla_zoom_green@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§G§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§G§Z§O§O§M')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "vanilla_zoom_aqua@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§C§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§C§Z§O§O§M')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "vanilla_zoom_blue@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§B§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§B§Z§O§O§M')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "vanilla_zoom_purple@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§P§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§P§Z§O§O§M')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "vanilla_zoom_pink@atlas_info.line_vanilla_tinted": {
+          "$line_size": [106.74, 9],
+          "$place_offset": [-4, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§F§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§F§Z§O§O§M')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      },
+      {
+        "vanilla_corner_default@atlas_info.line_vanilla": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§C§O§R§N')"
+        }
+      },
+      {
+        "vanilla_corner_white@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§S§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§S§C§O§R§N')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "vanilla_corner_red@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§H§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§H§C§O§R§N')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "vanilla_corner_orange@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§J§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§J§C§O§R§N')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "vanilla_corner_yellow@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§Y§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§Y§C§O§R§N')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "vanilla_corner_lime@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§I§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§I§C§O§R§N')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "vanilla_corner_green@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§G§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§G§C§O§R§N')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "vanilla_corner_aqua@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§C§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§C§C§O§R§N')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "vanilla_corner_blue@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§B§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§B§C§O§R§N')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "vanilla_corner_purple@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§P§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§P§C§O§R§N')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "vanilla_corner_pink@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§K§F§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§K§F§C§O§R§N')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      },
+      {
+        "vanilla_round_below_default@atlas_info.line_vanilla": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§B§E§L§O')"
+        }
+      },
+      {
+        "vanilla_round_below_white@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§S§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§S§B§E§L§O')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "vanilla_round_below_red@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§H§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§H§B§E§L§O')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "vanilla_round_below_orange@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§J§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§J§B§E§L§O')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "vanilla_round_below_yellow@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§Y§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§Y§B§E§L§O')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "vanilla_round_below_lime@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§I§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§I§B§E§L§O')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "vanilla_round_below_green@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§G§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§G§B§E§L§O')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "vanilla_round_below_aqua@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§C§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§C§B§E§L§O')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "vanilla_round_below_blue@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§B§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§B§B§E§L§O')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "vanilla_round_below_purple@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§P§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§P§B§E§L§O')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "vanilla_round_below_pink@atlas_info.line_vanilla_tinted": {
+          "$line_size": [68, 9],
+          "$place_offset": [-5.58, 74.58],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§F§B§E§L§O') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§F§B§E§L§O')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      },
+      {
+        "vanilla_round_zoom_default@atlas_info.line_vanilla": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§Z§O§O§M')"
+        }
+      },
+      {
+        "vanilla_round_zoom_white@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§S§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§S§Z§O§O§M')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "vanilla_round_zoom_red@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§H§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§H§Z§O§O§M')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "vanilla_round_zoom_orange@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§J§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§J§Z§O§O§M')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "vanilla_round_zoom_yellow@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§Y§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§Y§Z§O§O§M')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "vanilla_round_zoom_lime@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§I§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§I§Z§O§O§M')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "vanilla_round_zoom_green@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§G§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§G§Z§O§O§M')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "vanilla_round_zoom_aqua@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§C§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§C§Z§O§O§M')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "vanilla_round_zoom_blue@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§B§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§B§Z§O§O§M')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "vanilla_round_zoom_purple@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§P§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§P§Z§O§O§M')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "vanilla_round_zoom_pink@atlas_info.line_vanilla_tinted": {
+          "$line_size": [102, 9],
+          "$place_offset": [-6.37, 108.12],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§F§Z§O§O§M') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§F§Z§O§O§M')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      },
+      {
+        "vanilla_round_corner_default@atlas_info.line_vanilla": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§C§O§R§N')"
+        }
+      },
+      {
+        "vanilla_round_corner_white@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§S§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§S§C§O§R§N')",
+          "$tint": [1, 1, 1]
+        }
+      },
+      {
+        "vanilla_round_corner_red@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§H§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§H§C§O§R§N')",
+          "$tint": [0.95, 0.2, 0.2]
+        }
+      },
+      {
+        "vanilla_round_corner_orange@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§J§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§J§C§O§R§N')",
+          "$tint": [1, 0.55, 0.1]
+        }
+      },
+      {
+        "vanilla_round_corner_yellow@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§Y§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§Y§C§O§R§N')",
+          "$tint": [1, 0.9, 0.15]
+        }
+      },
+      {
+        "vanilla_round_corner_lime@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§I§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§I§C§O§R§N')",
+          "$tint": [0.55, 0.95, 0.15]
+        }
+      },
+      {
+        "vanilla_round_corner_green@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§G§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§G§C§O§R§N')",
+          "$tint": [0.2, 0.8, 0.3]
+        }
+      },
+      {
+        "vanilla_round_corner_aqua@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§C§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§C§C§O§R§N')",
+          "$tint": [0.15, 0.9, 0.9]
+        }
+      },
+      {
+        "vanilla_round_corner_blue@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§B§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§B§C§O§R§N')",
+          "$tint": [0.3, 0.55, 1]
+        }
+      },
+      {
+        "vanilla_round_corner_purple@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§P§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§P§C§O§R§N')",
+          "$tint": [0.65, 0.3, 0.95]
+        }
+      },
+      {
+        "vanilla_round_corner_pink@atlas_info.line_vanilla_tinted": {
+          "$line_size": [71.16, 9],
+          "$place_offset": [-4, 4],
+          "$shown": "(not ((#saved_info - 'ifati§V§A§N§Q§X§E§K§F§C§O§R§N') = #saved_info))",
+          "$text": "(#saved_info - 'ifati§V§A§N§Q§X§E§K§F§C§O§R§N')",
+          "$tint": [1, 0.45, 0.75]
+        }
+      }
+    ]
+  }
+}

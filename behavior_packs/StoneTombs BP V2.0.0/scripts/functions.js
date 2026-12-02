@@ -44,23 +44,23 @@ const PENDING_DEATH_PROCESSING = new Set();
 const DEFAULT_WORLD_PROPERTIES = {
   key_status: 0,
   owner_restriction: true,
-  show_cords_item: true,
+  show_cords_item: false,
   show_cords_chat: true,
   lose_key: false,
   tombs_name: true,
-  empty_inv: true,
+  empty_inv: false,
   spawn_zombie: false,
   spawn_bones: false,
   st_safe_placement: true,
   st_store_xp_percent: 100,
-  st_teleport_keys: true,
+  st_teleport_keys: false,
   st_teleport_level_cost: 0,
   st_tracking_enabled: true,
   st_grave_preview: true,
   st_access_mode: 0,
   st_public_after_minutes: 5,
-  st_expiration_minutes: 0,
-  st_expiration_action: 0,
+  st_expiration_minutes: 10,
+  st_expiration_action: 2,
   st_max_graves: 0,
   stonetombs_removed_v2: "[]"
 };
@@ -105,6 +105,14 @@ function translate(key, withArgs) {
 }
 
 export function initializeWorldDefaults() {
+  world.setDynamicProperty("owner_restriction", true);
+  world.setDynamicProperty("show_cords_item", false);
+  world.setDynamicProperty("show_cords_chat", true);
+  world.setDynamicProperty("st_access_mode", 0);
+  world.setDynamicProperty("st_teleport_keys", false);
+  world.setDynamicProperty("st_expiration_minutes", 10);
+  world.setDynamicProperty("st_expiration_action", 2);
+  world.setDynamicProperty("empty_inv", false);
   // Preserve the V1.8 access choice when an existing world is upgraded.
   if (world.getDynamicProperty("st_access_mode") === undefined && world.getDynamicProperty("owner_restriction") === false) {
     world.setDynamicProperty("st_access_mode", 3);
@@ -735,34 +743,7 @@ function keyLore(player, record) {
 }
 
 export function playerKey(player, recordOrCords, legacyDim) {
-  try {
-    let record = recordOrCords;
-    if (typeof recordOrCords === "string") {
-      const parts = recordOrCords.replace(/§./g, "").trim().split(/\s+/).map(Number);
-      record = {
-        id: "",
-        x: parts[0] || 0,
-        y: parts[1] || 0,
-        z: parts[2] || 0,
-        d: legacyDim || player.dimension.id
-      };
-    }
-
-    let itemId = "new:key";
-    if (numberProp("key_status", 0) === 1) {
-      itemId = Math.floor(Math.random() * 100) + 1 < 90 ? "new:key2" : "new:key";
-    }
-
-    const keepOnDeath = !boolProp("lose_key", false);
-    const item = new ItemStack(itemId);
-    item.keepOnDeath = keepOnDeath;
-    item.lockMode = "none";
-    item.setLore(keyLore(player, record));
-    const container = player.getComponent(EntityComponentTypes.Inventory)?.container;
-    if (!container) return;
-    const spare = container.addItem(item);
-    if (spare) player.dimension.spawnItem(spare, player.location);
-  } catch {}
+  // Keyless recovery: no physical key is generated.
 }
 
 export function addItem(player, itemStack, keepOnDeath, lockMode, lore) {
@@ -849,36 +830,13 @@ function nonOwnerHasAccess(grave) {
 }
 
 export function canOpenGrave(player, grave, itemStack) {
-  // The Config Key is a master grave key only for world/server administrators.
-  if (itemStack?.typeId === "new:config_key") return canConfigure(player);
+  const owner = String(grave.getDynamicProperty("st_owner") || "");
+  if (!owner || owner !== player.id) return false;
 
-  const publicNow = isGravePublic(grave);
+  const created = Number(grave.getDynamicProperty("st_created")) || 0;
+  if (created && Date.now() - created >= 10 * 60000) return false;
 
-  // An empty hand is valid ONLY when the grave is currently public.
-  // This makes Owner Then Public and Everyone genuinely keyless once public.
-  if (!itemStack) return publicNow;
-
-  const isGraveKey = itemStack.typeId === "new:key" || itemStack.typeId === "new:key2";
-  if (!isGraveKey) return false;
-
-  const owner = isGraveOwner(grave, player);
-  const keyId = parseGraveIdFromKey(itemStack);
-  const graveId = String(grave.getDynamicProperty("st_id") || "");
-
-  // Non-owners cannot use an unrelated Grave Key as a universal public key.
-  // Once public they can simply empty their hand. A matching transferred key
-  // is also accepted, but never before the grave becomes public.
-  if (!owner) {
-    if (!nonOwnerHasAccess(grave)) return false;
-    if (!graveId) return true;
-    return Boolean(keyId) && keyId === graveId;
-  }
-
-  // The owner can always use the correct Grave Key, even if the grave is public.
-  // Legacy owner keys/graves without V2 IDs remain compatible.
-  if (!graveId) return true;
-  if (!keyId) return true;
-  return keyId === graveId;
+  return true;
 }
 
 function graveInventory(grave) {
@@ -1323,9 +1281,10 @@ function consumeHeldKey(player, itemStack) {
 }
 
 export function recoverGraveFromHit(grave, player, itemStack, equipmentOnly = false) {
+  if (!canOpenGrave(player, grave, undefined)) return;
   const mode = getPlayerRecoveryMode(player);
   const result = restoreGrave(grave, player, mode, equipmentOnly);
-  if (result.finished) consumeHeldKey(player, itemStack);
+  // Keyless recovery: do not consume held items.
   return result;
 }
 
@@ -2022,7 +1981,7 @@ function configRecovery(player) {
 
 function configAccess(player) {
   if (!canConfigure(player)) return;
-  const expirationValues = [0, 15, 30, 60, 360, 720, 1440, 4320, 10080];
+  const expirationValues = [0, 10, 15, 30, 60, 360, 720, 1440, 4320, 10080];
   const maxValues = [0, 3, 5, 10, 20];
   const expIndex = Math.max(0, expirationValues.indexOf(numberProp("st_expiration_minutes", 0)));
   const maxIndex = Math.max(0, maxValues.indexOf(numberProp("st_max_graves", 0)));
@@ -2057,6 +2016,7 @@ function configAccess(player) {
       translate("stonetombs.ui.settings.expiration"),
       [
         translate("stonetombs.expiration.never"),
+        "10 Minutes",
         translate("stonetombs.expiration.15m"),
         translate("stonetombs.expiration.30m"),
         translate("stonetombs.expiration.1h"),

@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "Minimap 3D & Compass",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "icedfox_atlas_book": {
+      "textures": "textures/icedfox_atlas/book/guide/icon"
+    }
+  }
+}

@@ -41,3 +41,14 @@ Thumbs.db
 
 # Bedrock content logs
 /ContentLog*.txt
+
+# Preserve LevelDB transaction logs
+!worlds/**/db/*.log
+
+# Regenerated resource pack cache
+/minecraftpe/
+
+# SQLite temporary files
+*.db-shm
+*.db-wal
+*.db-journal

@@ -67,12 +67,28 @@ world.afterEvents.playerSpawn.subscribe(spawn => {
   const processedV2Death = processPendingDeath(player);
   if (!processedV2Death) processLegacyPendingDeath(player);
 
-  // Every player receives the StoneTombs Config Key once.
-  // The key opens both Personal Config and the protected Admin Config section.
-  if (spawn.initialSpawn && !player.hasTag("key_config")) {
-    addItem(player, "new:config_key", true, "none", []);
-    player.addTag("key_config");
-  }
+  // Remove obsolete StoneTombs keys on spawn.
+  const keyIds = new Set([
+    "new:key", "new:key2", "new:config_key", "new:key_multi"
+  ]);
+
+  try {
+    const inv = player.getComponent(EntityComponentTypes.Inventory)?.container;
+    if (inv) {
+      for (let i = 0; i < inv.size; i++) {
+        const item = inv.getItem(i);
+        if (item && keyIds.has(item.typeId)) inv.setItem(i);
+      }
+    }
+
+    const eq = player.getComponent(EntityComponentTypes.Equippable);
+    const offhand = eq?.getEquipment(EquipmentSlot.Offhand);
+    if (offhand && keyIds.has(offhand.typeId)) {
+      eq.setEquipment(EquipmentSlot.Offhand, undefined);
+    }
+  } catch {}
+
+
 });
 
 world.afterEvents.entityDie.subscribe(event => {
@@ -92,88 +108,22 @@ world.afterEvents.entityDie.subscribe(event => {
   dead_event(player, event.damageSource);
 });
 
-world.afterEvents.itemUse.subscribe(data => {
-  const player = data.source;
-  const itemStack = data.itemStack;
-  if (!player || !itemStack) return;
-
-  if (itemStack.typeId === "new:config_key") {
-    ConfigForm(player);
-    return;
-  }
-
-  // Legacy compatibility: existing Multi Keys still work, but new players no longer receive one.
-  // They now open Personal Config, where the Grave Manager lives.
-  if (itemStack.typeId === "new:key_multi") {
-    openPlayerSettings(player);
-    return;
-  }
-
-  if (itemStack.typeId === "new:key" || itemStack.typeId === "new:key2") {
-    if (player.isSneaking) {
-      toggleTrackingForKey(player, itemStack);
-      return;
-    }
-    teleportUsingKey(player, itemStack);
-  }
-});
+// Physical key interactions disabled.
 
 world.afterEvents.entityHitEntity.subscribe(event => {
   const grave = event.hitEntity;
   const player = event.damagingEntity;
+
   if (!grave || !player) return;
   if (grave.typeId !== "new:tumba") return;
   if (player.typeId !== "minecraft:player") return;
 
-  const equip = player.getComponent(EntityComponentTypes.Equippable);
-  if (!equip) return;
-  const hand = equip.getEquipment(EquipmentSlot.Mainhand);
-  const canUseEmptyHand = canOpenGrave(player, grave, undefined);
-
-  // Public graves can be recovered with an EMPTY hand. This applies to
-  // Everyone immediately and Owner Then Public after its timer expires.
-  if (!hand) {
-    if (!canUseEmptyHand) {
-      player.sendMessage({ translate: "action.players.no_key" });
-      return;
-    }
-
-    if (player.isSneaking) {
-      openRecoveryMenu(player, grave, undefined);
-      return;
-    }
-
-    recoverGraveFromHit(grave, player, undefined, false);
+  if (!canOpenGrave(player, grave, undefined)) {
+    player.sendMessage("This grave is not yours or has expired.");
     return;
   }
 
-  const validKey = hand.typeId === "new:key" || hand.typeId === "new:key2" || hand.typeId === "new:config_key";
-  if (!validKey) {
-    if (canUseEmptyHand) {
-      player.sendMessage({ translate: "stonetombs.message.public_empty_hand" });
-    } else {
-      player.sendMessage({ translate: "action.players.no_key" });
-    }
-    return;
-  }
-
-  if (!canOpenGrave(player, grave, hand)) {
-    // A public grave does not turn unrelated keys (or a normal player's Config
-    // Key) into master keys. Empty the hand instead.
-    if (canUseEmptyHand) {
-      player.sendMessage({ translate: "stonetombs.message.public_empty_hand" });
-    } else {
-      player.sendMessage({ translate: "stonetombs.message.wrong_grave_key" });
-    }
-    return;
-  }
-
-  if (player.isSneaking) {
-    openRecoveryMenu(player, grave, hand);
-    return;
-  }
-
-  recoverGraveFromHit(grave, player, hand, false);
+  recoverGraveFromHit(grave, player, undefined, false);
 });
 
 // Tracking / nearby grave preview. Kept at 10 ticks for responsiveness without a per-tick scan.
