@@ -1,0 +1,40 @@
+# Server executable
+/bedrock_server
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+.console_history
+packet-statistics.txt
+
+# Runtime cache
+.sentry-native/
+premium_cache/
+.cache/
+*.tmp
+*.pid
+
+# LevelDB lock
+worlds/**/db/LOCK
+
+# Local backups
+backups/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
