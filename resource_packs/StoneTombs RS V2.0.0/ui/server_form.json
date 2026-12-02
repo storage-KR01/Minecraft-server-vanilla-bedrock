@@ -1,0 +1,125 @@
+{
+  "namespace": "server_form",
+  "main_screen_content": {
+    "type": "panel",
+    "size": [
+      0,
+      0
+    ],
+    "controls": [
+      {
+        "server_form_factory": {
+          "type": "factory",
+          "control_ids": {
+            "long_form": "@server_form.long_form",
+            "custom_form": "@server_form.custom_form"
+          }
+        }
+      },
+      {
+        "torch_ui": {
+          "type": "image",
+          "texture": "textures/ui/torch_ui",
+          "layer": 5,
+          "alpha": 1,
+          "size": [
+            280,
+            280
+          ],
+          "offset": [
+            -2,
+            -32
+          ],
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#title_text = '§l§6--Torch Config--'))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "oreminer_ui": {
+          "type": "image",
+          "texture": "textures/ui/ore_miner_ui",
+          "layer": 5,
+          "alpha": 1,
+          "size": [
+            276,
+            276
+          ],
+          "offset": [
+            -2,
+            -17
+          ],
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#title_text = '§l§5-Ore Miner Function-'))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "stonetombs_ui": {
+          "type": "image",
+          "texture": "textures/ui/stonetombs_ui",
+          "layer": 5,
+          "alpha": 1,
+          "size": [
+            260,
+            260
+          ],
+          "offset": [
+            -2,
+            -18
+          ],
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#title_text = '§l§0'))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "tree_ui": {
+          "type": "image",
+          "texture": "textures/ui/ui_form",
+          "layer": 5,
+          "alpha": 1,
+          "size": [
+            310,
+            310
+          ],
+          "offset": [
+            0,
+            -15
+          ],
+          "bindings": [
+            {
+              "binding_name": "#title_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "(#title_text = '§l§5'))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

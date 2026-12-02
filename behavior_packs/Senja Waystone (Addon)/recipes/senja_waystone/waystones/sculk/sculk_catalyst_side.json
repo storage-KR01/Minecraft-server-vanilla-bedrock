@@ -1,0 +1,1 @@
+{"format_version":"1.20.10","minecraft:recipe_shapeless":{"description":{"identifier":"senjacraft:waystone_sculk_catalyst_side"},"tags":["crafting_table"],"ingredients":[{"item":"senjacraft:waystone_sculk_catalyst_top"}],"unlock":[{"item":"senjacraft:warpstone"}],"result":{"item":"senjacraft:waystone_sculk_catalyst_side"}}}

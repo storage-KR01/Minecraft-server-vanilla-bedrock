@@ -1,0 +1,1 @@
+import{world as a0_0x52cc96}from'@minecraft/server';a0_0x52cc96['afterEvents']['entityLoad']['subscribe'](({entity:_0x290de8})=>{_0x290de8['isValid']&&_0x290de8['removeTag']('senja_waystone:teleporter');});

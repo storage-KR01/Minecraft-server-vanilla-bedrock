@@ -1,0 +1,50 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Senja Waystone v1.0.0 (Texture)",
+    "description": "pack.description",
+    "uuid": "6343f697-d118-4196-91ea-14eb2fa54e8a",
+    "min_engine_version": [
+      1,
+      26,
+      10
+    ],
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "pack_scope": "world"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "aed466ca-1ab9-4f51-bd3f-8e31276d3124",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "SenjaCraft"
+    ],
+    "url": "https://www.curseforge.com/minecraft-bedrock/addons/senja-waystone"
+  },
+  "capabilities": [
+    "pbr"
+  ],
+  "dependencies": [
+    {
+      "uuid": "2c0335af-4d7c-4117-9e29-2c7e30adb649",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

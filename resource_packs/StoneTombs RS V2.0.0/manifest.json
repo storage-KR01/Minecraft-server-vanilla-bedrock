@@ -1,0 +1,27 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "§3§lMade by SystemTv Twitter@SystemTv_",
+        "name": "StoneTombs Addon V2.0.0 §9Resources Pack",
+        "uuid": "9fc53a12-7b83-4d48-b161-d05ee0e45974",
+        "version": [1, 0, 0],
+        "min_engine_version": [1, 13, 0]
+    },
+	"metadata": {
+		"product_type": "addon"
+	},
+    "modules": [
+        {
+            "description": "§3§lMade by SystemTv Twitter@SystemTv_",
+            "type": "resources",
+            "uuid": "6aec2133-0626-4a60-baf7-9a25ff82a03c",
+            "version": [1, 0, 0]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "dfa17766-1ae0-4dc8-910b-a7b6e9524922",
+            "version": [ 1, 0, 0 ]
+        }
+    ]
+}

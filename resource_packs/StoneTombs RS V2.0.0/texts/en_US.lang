@@ -1,0 +1,246 @@
+
+stonetombs.message.owner_created=You are now the owner of this world.
+stonetombs.message.config_not_granted=Only the owner can configure graves. No special item was granted.
+
+stonetombs.ui.info.tomb_nro=§7Grave Number:§r
+stonetombs.message.config_denied=Only the world/server administrator can open Admin Config. You need administrator permissions to use this section.
+stonetombs.message.config_saved=StoneTombs settings saved.
+stonetombs.message.player_settings_saved=Your StoneTombs settings were saved.
+stonetombs.message.create_failed=The grave could not be created. Your inventory was not moved.
+stonetombs.message.max_graves=You reached the maximum number of active graves. Your inventory was not moved.
+stonetombs.message.wrong_grave_key=This key cannot open that grave.
+stonetombs.message.partial_restore=Your inventory does not have enough space. Items remaining in grave:
+stonetombs.message.xp_restored=Experience restored:
+stonetombs.message.grave_not_found=That grave is no longer registered.
+stonetombs.message.grave_may_be_missing=The grave could not be found after loading the area. It may already have been recovered or removed.
+stonetombs.message.teleport_failed=Could not teleport to the grave location.
+stonetombs.message.tracking_disabled=Grave tracking is disabled by the server.
+stonetombs.message.tracking_started=Grave tracking started.
+stonetombs.message.tracking_stopped=Grave tracking stopped.
+stonetombs.message.delete_load_first=Load or teleport to the grave first before deleting it.
+stonetombs.message.grave_deleted=The grave and its stored contents were deleted.
+
+stonetombs.ui.back=§l§4< Back
+stonetombs.ui.manager.title=StoneTombs - My Graves
+stonetombs.ui.manager.body=Select one of your active graves.
+stonetombs.ui.manager.empty=You do not have any registered graves.
+stonetombs.ui.player_settings=Player Settings
+stonetombs.ui.details.title=Grave
+stonetombs.ui.details.track=Track Grave
+stonetombs.ui.details.teleport=Teleport to Grave
+stonetombs.ui.details.info=Grave Information
+stonetombs.ui.details.delete=Delete Grave
+stonetombs.ui.info.title=Grave Information
+stonetombs.ui.info.number=Grave:
+stonetombs.ui.info.dimension=§7Dimension:
+stonetombs.ui.info.coords=§7Coordinates:§r
+stonetombs.ui.info.cause=Death cause:
+stonetombs.ui.info.xp=Stored XP:
+stonetombs.ui.delete.title=Delete Grave
+stonetombs.ui.delete.warning=This permanently deletes the grave and every item still stored inside it. This cannot be undone.
+stonetombs.ui.delete.confirm=Delete Permanently
+stonetombs.ui.delete.cancel=Cancel
+stonetombs.ui.recovery.title=Recover Grave
+stonetombs.ui.recovery.body=Choose what you want to recover. Stored item slots:
+stonetombs.ui.recovery.all=Restore Everything
+stonetombs.ui.recovery.equipment=Restore Equipment Only
+stonetombs.ui.recovery.info=View Grave Information
+stonetombs.ui.server.general=General Settings
+stonetombs.ui.server.recovery=Recovery & Safety
+stonetombs.ui.server.access=Access & Cleanup
+stonetombs.ui.settings.recovery_mode=Recovery Mode
+stonetombs.ui.settings.preview=Show nearby grave preview
+stonetombs.ui.settings.safe_placement=Smart Safe Grave Placement
+stonetombs.ui.settings.void_platform=Automatic 4x4 emergency platform (always enabled)
+stonetombs.ui.settings.store_xp=Store player experience in grave
+stonetombs.ui.settings.teleport_keys=Allow grave-key teleport
+stonetombs.ui.settings.tracking=Allow live grave tracking
+stonetombs.ui.settings.preview_global=Enable nearby grave preview by default
+stonetombs.ui.settings.access_mode=Grave Access
+stonetombs.ui.settings.public_after=Make graves public after
+stonetombs.ui.settings.expiration=Grave Expiration
+stonetombs.ui.settings.expiration_action=When a grave expires
+stonetombs.ui.settings.max_graves=Maximum active graves per player
+
+stonetombs.mode.original_slots=Original Slots + Auto Equip
+stonetombs.mode.fill_inventory=Auto Equip + Fill Inventory
+stonetombs.mode.drop_items=Auto Equip + Drop Remaining Items
+stonetombs.access.owner=Owner Only
+stonetombs.access.public_timer=Owner Only, Then Public
+stonetombs.access.everyone=Everyone
+stonetombs.expiration.never=Never
+stonetombs.expiration.30s_test=30 Seconds (Testing)
+stonetombs.expiration.15m=15 Minutes
+stonetombs.expiration.30m=30 Minutes
+stonetombs.expiration.1h=1 Hour
+stonetombs.expiration.6h=6 Hours
+stonetombs.expiration.12h=12 Hours
+stonetombs.expiration.24h=24 Hours
+stonetombs.expiration.3d=3 Days
+stonetombs.expiration.7d=7 Days
+stonetombs.expiration.keep=Keep Grave
+stonetombs.expiration.drop=Remove Grave and Drop Items
+stonetombs.expiration.delete=Remove Grave and Delete Items
+stonetombs.max.unlimited=Unlimited
+stonetombs.key.always_enchanted=Always Enchanted Key
+stonetombs.key.random_enchanted=Random Enchanted Key
+
+stonetombs.actionbar.tracking=Grave
+stonetombs.actionbar.tracking_other_dimension=Grave is in
+stonetombs.actionbar.preview=Your Grave
+
+stonetombs.color.default=Default
+stonetombs.color.red=Red
+stonetombs.color.yellow=Yellow
+stonetombs.color.grey=Grey
+stonetombs.color.cyan=Cyan
+stonetombs.color.purple=Purple
+stonetombs.color.blue=Blue
+stonetombs.color.green=Green
+stonetombs.color.orange=Orange
+stonetombs.color.dark_red=Dark Red
+stonetombs.color.dark_cyan=Dark Cyan
+stonetombs.color.dark_purple=Dark Purple
+stonetombs.color.dark_blue=Dark Blue
+stonetombs.color.dark_green=Dark Green
+stonetombs.color.dark_grey=Dark Grey
+
+stonetombs.cause.unknown=Unknown
+stonetombs.cause.anvil=Anvil
+stonetombs.cause.blockExplosion=Block explosion
+stonetombs.cause.charging=Charging attack
+stonetombs.cause.contact=Contact damage
+stonetombs.cause.drowning=Drowning
+stonetombs.cause.entityAttack=Entity attack
+stonetombs.cause.entityExplosion=Entity explosion
+stonetombs.cause.fall=Fall
+stonetombs.cause.fallingBlock=Falling block
+stonetombs.cause.fire=Fire
+stonetombs.cause.fireTick=Burning
+stonetombs.cause.fireworks=Fireworks
+stonetombs.cause.flyIntoWall=Flew into a wall
+stonetombs.cause.freezing=Freezing
+stonetombs.cause.lava=Lava
+stonetombs.cause.lightning=Lightning
+stonetombs.cause.magic=Magic
+stonetombs.cause.magma=Magma block
+stonetombs.cause.none=Unknown
+stonetombs.cause.override=Other
+stonetombs.cause.piston=Piston
+stonetombs.cause.projectile=Projectile
+stonetombs.cause.stalactite=Falling stalactite
+stonetombs.cause.stalagmite=Stalagmite
+stonetombs.cause.starve=Starvation
+stonetombs.cause.suffocation=Suffocation
+stonetombs.cause.suicide=Self-inflicted damage
+stonetombs.cause.temperature=Temperature
+stonetombs.cause.thorns=Thorns
+stonetombs.cause.void=Void
+stonetombs.cause.wither=Wither
+
+body.grave.key_config=StoneTombs Configuration
+body.grave.visual_config=Customize how your graves look.
+body.grave.model_config=Choose the model used by your graves.
+button.grave.model_config=Grave Model
+button.grave.color_name=Name Color
+button.grave.visual_config=Visual Configuration
+button.grave.random_model=Random Model
+button.grave.model_select=Grave Model
+responce.grave.random_model=Random grave model selected.
+responce.grave.model=Grave model selected:
+responce.grave.color_name=Grave name color updated.
+dropdown.grave.color_name=Grave Name Color
+dropdown.grave.key_mode=Grave Key Mode
+options.config.name=Show player name on grave
+options.config.show_chat=Show grave coordinates in chat
+options.config.show_key=Show grave coordinates on key
+options.config.lose=Keys can be lost on death
+options.config.inv=Create graves with an empty inventory
+options.config.zombie=Chance to spawn a zombie when opening a grave
+options.config.bones=Drop bones when opening a grave
+action.graves.empty=No grave was created because you had no items or stored experience.
+action.players.no_key=You need a StoneTombs key to open this grave.
+action.players.death=Your grave was created at: 
+
+stonetombs.ui.player_settings.body=Configure how your own graves look and how items are restored.
+
+stonetombs.ui.player_settings.recovery=Recovery Preferences
+
+stonetombs.dimension.overworld=§5Overworld§r
+
+stonetombs.dimension.nether=Nether
+
+stonetombs.dimension.end=The End
+
+stonetombs.item.config_key=§l§bConfig Key
+
+stonetombs.item.grave_key=§l§cGrave Key
+
+stonetombs.item.multi_key=§l§dMulti Key§r§7 - Grave Manager
+
+stonetombs.time.30s=30 Seconds
+stonetombs.time.1m=1 Minute
+stonetombs.time.5m=5 Minutes
+stonetombs.time.15m=15 Minutes
+stonetombs.time.30m=30 Minutes
+stonetombs.time.60m=60 Minutes
+stonetombs.unit.meter_short=m
+stonetombs.unit.xp_short=XP
+
+stonetombs.ui.info.age=Age:
+stonetombs.ui.info.items=Stored item slots:
+stonetombs.ui.settings.teleport_cost=Teleport XP level cost
+stonetombs.teleport_cost.free=Free
+stonetombs.teleport_cost.1=1 Level
+stonetombs.teleport_cost.3=3 Levels
+stonetombs.teleport_cost.5=5 Levels
+stonetombs.teleport_cost.10=10 Levels
+stonetombs.message.teleport_cost_missing=You need this many XP levels to teleport:
+stonetombs.time.seconds=seconds
+stonetombs.time.minutes=minutes
+stonetombs.time.hours=hours
+stonetombs.time.days=days
+stonetombs.cause.campfire=Campfire
+stonetombs.cause.maceSmash=Mace smash
+stonetombs.cause.ramAttack=Ram attack
+stonetombs.cause.selfDestruct=Self destruct
+stonetombs.cause.sonicBoom=Sonic boom
+stonetombs.cause.soulCampfire=Soul campfire
+
+stonetombs.ui.config_hub.body=Choose the section you want to open.
+stonetombs.ui.config_hub.admin=Admin Config
+stonetombs.ui.config_hub.personal=Personal Config
+stonetombs.ui.admin.body=Server-wide StoneTombs settings. Only the world/server owner or an operator can change these options.
+stonetombs.ui.personal_config.body=Manage your graves and configure your personal StoneTombs preferences.
+stonetombs.ui.personal.grave_manager=Grave Manager
+stonetombs.message.admin_config_denied=Only an Operator or the world owner registered by an earlier StoneTombs version can open Admin Config. If this is a new world and you are the host, set your player permission to Operator to use this section.
+
+stonetombs.message.teleport_disabled=Grave teleportation is disabled by the server.
+stonetombs.message.key_not_enchanted=This Grave Key is not enchanted and cannot teleport. Sneak + use it to track your grave.
+stonetombs.message.manager_teleport_random=Teleporting from Personal Config is unavailable while Random Enchanted Key mode is enabled. Use the enchanted Grave Key if you received one.
+
+stonetombs.ui.guide.button=Help & Guide
+stonetombs.ui.guide.body=Learn what every option available from the Config Key does. Choose a topic.
+stonetombs.ui.guide.basics=Config Key Basics
+stonetombs.ui.guide.keys=Grave Keys, Teleport & Tracking
+stonetombs.ui.guide.basics_body=§l§bConfig Key Basics§r\n\nEvery player receives the Config Key. Using it opens three sections:\n§eAdmin Config§r - Global world/server settings. Only players with administrator/operator permissions can change them.\n§aPersonal Config§r - Your own graves and preferences. Available to everyone.\n§bHelp & Guide§r - Explains every option.\n\nThe Config Key can also act as a master grave key only for administrators.
+stonetombs.ui.guide.personal_body=§l§aPersonal Config§r\n\n§eGrave Manager§r - Shows up to 20 of your newest active graves. Select one to track it, teleport when allowed, view its information or permanently delete it.\n\n§eRecovery Preferences§r - Choose how items return when a grave is recovered and whether nearby-grave preview is shown.\n\n§eVisual Config§r - Choose a random or specific tomb model and your tomb name color.
+stonetombs.ui.guide.admin_body=§l§cAdmin Config§r\n\nOnly administrators/operators can change these settings.\n\n§eGeneral Config§r\n- Grave Key mode: Always Enchanted or Random Enchanted.\n- Show player name on tomb.\n- Show grave coordinates in chat.\n- Show coordinates on Grave Keys.\n- Decide whether Grave Keys can be lost on death.\n- Allow graves with empty inventories.\n- Optional zombie chance and bone drops when opening graves.\n\n§eRecovery & Safety§r\n- Percentage of XP stored.\n- Enable or disable Grave Key teleport.\n- Teleport XP level cost.\n- Enable tracking and nearby-grave preview.\n\nSafe grave placement is no longer a toggle. StoneTombs always searches for natural safe ground first and automatically creates a 4x4 emergency platform only when no safe location can be found.\n\n§eAccess & Cleanup§r\n- Who may open graves.\n- Public access delay.\n- Grave expiration time and action.\n- Maximum active graves per player.
+stonetombs.ui.guide.recovery_body=§l§6Recovery Modes§r\n\n§eOriginal Slots + Auto Equip§r - Equipment returns to its equipment slots and inventory items try to return to the exact slots they occupied before death. If a slot is occupied, StoneTombs uses another available inventory space.\n\n§eAuto Equip + Fill Inventory§r - Equipment is restored first, then the remaining items are compacted into available inventory spaces without preserving their original positions.\n\n§eAuto Equip + Drop Remaining Items§r - Equipment is restored when possible and the remaining items are dropped near the grave instead of being inserted into the inventory.\n\nSneak + hit a grave with its key to open the recovery menu and optionally recover equipment only.
+stonetombs.ui.guide.keys_body=§l§dGrave Keys, Teleport & Tracking§r\n\n§eAlways Enchanted§r - Every grave gives an enchanted Grave Key and that key can teleport when server teleport is enabled.\n\n§eRandom Enchanted§r - Most Grave Keys are normal and cannot teleport; only the enchanted key can. The teleport button in Personal Config is also unavailable in this mode so it cannot bypass the random chance.\n\nIf Grave Key teleport is disabled globally, no key can teleport.\n\n§eControls§r\n- Use an enchanted Grave Key: teleport to its grave when allowed.\n- Sneak + use a Grave Key: start or stop tracking that grave.\n- Hit the grave with its key: recover using your selected Recovery Mode.\n- Sneak + hit: open the recovery menu.\n\nTracking shows distance and direction in the action bar.
+stonetombs.ui.guide.access_body=§l§5Access & Cleanup§r\n\n§eOwner Only§r - Only the grave owner can open it.\n§eOwner Then Public§r - The grave starts private and becomes public after the configured delay. The available delays include 30 seconds, 1, 5, 15, 30 or 60 minutes. The delay setting only affects this access mode.\n§eEveryone§r - The grave is public immediately, so the public-delay setting is ignored.\n\nWhen an Owner Then Public grave reaches its timer, its owner receives a chat message identifying the grave by number, coordinates and dimension, plus a notification sound. The alert is sent once for each grave.\n\n§eGrave Expiration§r - Choose how long graves remain active. Available times are Never, 30 Seconds (Testing), 15 Minutes, 30 Minutes, 1 Hour, 6 Hours, 12 Hours, 24 Hours, 3 Days and 7 Days. If an actual expiration action is enabled, an online owner receives a warning about 5 minutes before normal timers expire, including the grave number, coordinates and dimension. The 30-second testing timer warns about 10 seconds before expiration. When the loaded grave finally expires, the online owner is told exactly which grave expired and a sound is played.\n- §fKeep Grave§r: the grave is not removed when the timer is reached.\n- §fRemove Grave and Drop Items§r: the grave disappears and all stored items are dropped at the grave location.\n- §fRemove Grave and Delete Items§r: the grave disappears and all stored items are permanently deleted.\n\nExpiration alerts are online-only; StoneTombs does not send them later if the owner was offline.\n\n§eMaximum Graves§r - Limits how many active graves each player can have at the same time.
+
+stonetombs.ui.guide.public_graves=Public Graves & Keys
+stonetombs.ui.guide.safe_placement=Safe Grave Placement
+stonetombs.ui.guide.safe_placement_body=§l§aSafe Grave Placement§r\n\nThis safety system is §lpermanently enabled§r and cannot be turned off.\n\n§e1. Search first§r - When you die, StoneTombs first searches nearby and across suitable heights for natural ground where the grave can exist safely. It avoids lava, unsafe empty space and locations where the grave would have no stable floor.\n\n§e2. Use natural ground when possible§r - If a valid location is found, the grave is placed there and StoneTombs does not create any platform.\n\n§e3. Automatic emergency platform§r - Only if no safe natural location can be found, StoneTombs creates a §l4x4§r emergency platform and places the grave safely on it.\n\nThis behavior is automatic because disabling either safe placement or the emergency fallback could cause graves to fall into the void or fail to generate correctly.
+stonetombs.ui.guide.public_graves_body=§l§bPublic Graves & Grave Keys§r\n\n§eOwner Only§r - The grave stays private. The owner must use the correct Grave Key to recover it.\n\n§eOwner Then Public§r - Before the timer ends, only the owner can recover it with the correct Grave Key. The timer can be set to 30 seconds, 1, 5, 15, 30 or 60 minutes. After the timer ends, the grave becomes public and any player can recover it with an empty hand. When this happens, the owner is notified once in chat with the grave number, coordinates and dimension, and a notification sound is played. If the owner was offline when the timer finished, the notification appears after they return while that grave is still active.\n\n§eEveryone§r - The grave is public immediately. Any player can recover it with an empty hand from the start, so no "became public" timer alert is needed.\n\n§eWhat happens to the owner's Grave Key?§r\nThe owner still receives the Grave Key even when the grave is public. The key remains useful for coordinates, tracking and teleport when allowed. It is not required to open a public grave.\n\nIf another player completely recovers the public grave, the grave is removed. If the owner is online, StoneTombs also removes the matching Grave Key. If the owner is offline, the old key becomes invalid and will report that the grave no longer exists.\n\n§eImportant§r - Public graves must be opened with an empty hand unless you are using the correct Grave Key or an administrator Config Key. Unrelated Grave Keys are never universal keys.
+stonetombs.message.grave_became_public=§eOne of your graves is now public!§r Any player can now recover it with an empty hand:
+stonetombs.message.public_empty_hand=This grave is public. Empty your hand to recover it.
+stonetombs.message.grave_recovered_by_other=Your grave was fully recovered by:
+
+stonetombs.message.grave_expiration_warning=§6Warning: one of your graves will expire in about 5 minutes:
+stonetombs.message.grave_expiration_warning_test=§6Warning: one of your graves will expire in about 10 seconds:
+
+stonetombs.message.grave_expired_drop=§cOne of your graves expired.§r The grave was removed and its stored items were dropped at its location:
+
+stonetombs.message.grave_expired_delete=§cOne of your graves expired.§r The grave and all stored items were permanently removed:

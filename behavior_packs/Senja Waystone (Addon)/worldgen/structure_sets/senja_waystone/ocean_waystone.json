@@ -1,0 +1,18 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:structure_set": {
+    "description": {
+      "identifier": "senja_waystone:ocean_waystone"
+    },
+    "placement": {
+      "type": "minecraft:random_spread",
+      "spread_type": "triangular",
+      "salt": 76428,
+      "spacing": 16,
+      "separation": 1
+    },
+    "structures": [
+      { "structure": "senja_waystone:ocean_waystone", "weight": 1 }
+    ]
+  }
+}

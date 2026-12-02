@@ -1,0 +1,1 @@
+{"format_version":"1.20.10","minecraft:recipe_shaped":{"description":{"identifier":"senjacraft:waystone_oxidized_cut_copper"},"tags":["crafting_table"],"pattern":["SSS","SWS","SSS"],"key":{"S":{"item":"minecraft:oxidized_cut_copper"},"W":{"item":"senjacraft:warpstone"}},"unlock":[{"item":"senjacraft:warpstone"}],"result":{"item":"senjacraft:waystone_oxidized_cut_copper"}}}

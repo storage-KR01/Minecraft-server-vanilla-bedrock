@@ -1,0 +1,18 @@
+
+[generation]
+# Speed mode: light, medium or intense. Easiest to change in game with /chunkize config.
+mode = "medium"
+minActiveAreas = 1
+edgeMargin = 1
+cellTimeoutSeconds = 60
+maxRadius = 50000
+
+[crabsmp]
+# Never load, generate or touch anything within crabsmpRadius blocks of x=0 z=0.
+enabled = false
+crabsmpRadius = 400
+
+[progress]
+autoResume = true
+logIntervalSeconds = 30
+saveIntervalSeconds = 30

@@ -1,0 +1,1 @@
+import{world as a0_0x303a80}from'@minecraft/server';a0_0x303a80['afterEvents']['playerSpawn']['subscribe'](({player:_0x23b035,initialSpawn:_0x2547ba})=>{_0x2547ba&&_0x23b035['removeTag']('senja_waystone:teleporter');});

@@ -1,0 +1,40 @@
+{
+  "resource_pack_name": "Senja Waystone",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "senjacraft:null": { "textures": "textures/null" },
+
+    "senja_waystone:teleporter_pad_bottom": { "textures": "textures/senja_waystone/blocks/teleporter_pad/bottom" },
+    "senja_waystone:teleporter_pad_base": { "textures": "textures/senja_waystone/blocks/teleporter_pad/base" },
+    "senja_waystone:teleport_shard": { "textures": "textures/senja_waystone/items/teleport_shard" },
+    "senja_waystone:teleport_shard_broken": { "textures": "textures/senja_waystone/items/teleport_shard_broken" },
+    "senja_waystone:warpstone": { "textures": "textures/senja_waystone/items/warpstone" },
+
+    "senjacraft:r_white": { "textures": "textures/senja_waystone/blocks/letters" },
+    "senjacraft:r_light_gray": { "textures": "textures/senja_waystone/blocks/letters_light_gray" },
+    "senjacraft:r_gray": { "textures": "textures/senja_waystone/blocks/letters_gray" },
+    "senjacraft:r_black": { "textures": "textures/senja_waystone/blocks/letters_black" },
+    "senjacraft:r_brown": { "textures": "textures/senja_waystone/blocks/letters_brown" },
+    "senjacraft:r_red": { "textures": "textures/senja_waystone/blocks/letters_red" },
+    "senjacraft:r_orange": { "textures": "textures/senja_waystone/blocks/letters_orange" },
+    "senjacraft:r_yellow": { "textures": "textures/senja_waystone/blocks/letters_yellow" },
+    "senjacraft:r_lime": { "textures": "textures/senja_waystone/blocks/letters_lime" },
+    "senjacraft:r_green": { "textures": "textures/senja_waystone/blocks/letters_green" },
+    "senjacraft:r_cyan": { "textures": "textures/senja_waystone/blocks/letters_cyan" },
+    "senjacraft:r_light_blue": { "textures": "textures/senja_waystone/blocks/letters_light_blue" },
+    "senjacraft:r_blue": { "textures": "textures/senja_waystone/blocks/letters_blue" },
+    "senjacraft:r_purple": { "textures": "textures/senja_waystone/blocks/letters_purple" },
+    "senjacraft:r_magenta": { "textures": "textures/senja_waystone/blocks/letters_magenta" },
+    "senjacraft:r_pink": { "textures": "textures/senja_waystone/blocks/letters_pink" },
+
+    "senja_waystone:chiseled_bookshelf": { "textures": "textures/blocks/chiseled_bookshelf_occupied" },
+    "senja_waystone:crafter_top": { "textures": "textures/blocks/crafter_top_crafting" },
+    "senja_waystone:creaking_heart_top": { "textures": "textures/blocks/creaking_heart_top_active" },
+    "senja_waystone:respawn_anchor_side4": { "textures": "textures/blocks/respawn_anchor_side4" },
+    "senja_waystone:sculk_shrieker": { "textures": "textures/blocks/sculk_shrieker_can_summon_inner_top" },
+    "senja_waystone:sculk_catalyst_side": { "textures": "textures/blocks/sculk_catalyst_side_bloom" },
+    "senja_waystone:sculk_catalyst_top": { "textures": "textures/blocks/sculk_catalyst_top_bloom" }
+  }
+}

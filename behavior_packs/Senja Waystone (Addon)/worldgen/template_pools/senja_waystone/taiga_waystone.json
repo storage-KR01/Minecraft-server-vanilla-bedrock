@@ -1,0 +1,37 @@
+{
+  "format_version": "1.26.10",
+  "minecraft:template_pool": {
+    "description": {
+      "identifier": "senja_waystone:senja_waystone/taiga_waystone"
+    },
+    "elements": [
+      {
+        "weight": 5,
+        "element": {
+          "location": "senja_waystone/normal/taiga_waystone_structure",
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "processors": "senja_waystone:senja_waystone/taiga_waystone"
+        }
+      },
+      {
+        "weight": 4,
+        "element": {
+          "location": "senja_waystone/plates/taiga_waystone_structure",
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "processors": "senja_waystone:senja_waystone/taiga_waystone"
+        }
+      },
+      {
+        "weight": 1,
+        "element": {
+          "location": "senja_waystone/classic/taiga_waystone_structure",
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "processors": "senja_waystone:senja_waystone/taiga_waystone"
+        }
+      }
+    ]
+  }
+}

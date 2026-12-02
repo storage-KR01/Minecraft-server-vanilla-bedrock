@@ -1,0 +1,137 @@
+## ══════════════════════════════════════════════════════════
+## SHARED SECTION
+## ══════════════════════════════════════════════════════════
+##Menu Configs
+dl_vmtc:configs_menu=Vein Miner & Tree Cap\nMenú de Configuraciones
+##
+##FORM BUTTONS
+dl_vmtc:form_title=Menú VM & TC
+dl_vmtc:form_body_welcome=¡Bienvenido a §eVein Miner & Tree Capitator!§r\nPuedes usar los botones de abajo para navegar el menú.
+dl_vmtc:form_button_1=Info del Addon
+dl_vmtc:form_button_2=Configuración del Addon
+dl_vmtc:form_button_3=Changelog del Addon
+dl_vmtc:form_button_4=§4Salir del Menú
+dl_vmtc:back_button=§4Regresar
+##
+##CONFIG BUTTONS
+dl_vmtc:config_title=Menú de Configuración VM & TC
+dl_vmtc:config_body_select=\nElige lo que quieres configurar:
+dl_vmtc:config_button_1=Configuraciones Globales
+dl_vmtc:config_button_2=Configuraciones del Cortador de Árboles
+dl_vmtc:config_button_3=Configuraciones del Minero de Vetas
+dl_vmtc:operator_settings_button=Configuración de Modo Servidor
+##
+##CONFIG WINDOW TITLES
+dl_vmtc:config_global_title=Configuración Global
+dl_vmtc:config_treecap_title=Configuración del Cortador de Árboles
+dl_vmtc:config_veinminer_title=Configuración del Minero de Vetas
+##
+
+##GLOBAL CONFIG
+dl_vmtc:config_global_howActivate=Modo de Activación
+dl_vmtc:config_global_batchDelaySpeed=Velocidad de Retraso entre Lotes
+dl_vmtc:config_global_activationText=Texto Informativo
+dl_vmtc:config_global_blocksCounter=Contador de Bloques
+dl_vmtc:config_global_toolProtection=Protección de Herramienta
+##
+## ══════════════════════════════════════════════════════════
+## TREE CAPITATOR SECTION
+## ══════════════════════════════════════════════════════════
+##TREE CAPITATOR CONFIG
+dl_vmtc:config_treecap_axeDuration=Durabilidad del Hacha
+dl_vmtc:config_treecap_autoReplant=Auto-Replantado
+dl_vmtc:config_treecap_leafBreakingMode=Modo de Romper Hojas
+dl_vmtc:config_treecap_decaySpeed=Velocidad de Deterioro
+dl_vmtc:config_treecap_decaySpeed_hint=Modo de Rompimiento Retardado
+dl_vmtc:config_treecap_logsPerBatch=Troncos por Lote
+
+## ══════════════════════════════════════════════════════════
+## VEIN MINER SECTION
+## ══════════════════════════════════════════════════════════
+##VEIN MINER CONFIG
+dl_vmtc:config_veinminer_pickDuration=Durabilidad del Pico
+dl_vmtc:config_veinminer_maxBlocks=Máximo de Bloques
+dl_vmtc:config_veinminer_blocksPerBatch=Bloques por Lote
+dl_vmtc:config_veinminer_autoPickup=Auto-Recolección
+##
+##CONFIRMATION SYSTEM
+dl_vmtc:confirmation_title=Confirmar Configuraciones
+dl_vmtc:confirmation_question=§e¿Estás seguro de que quieres aplicar las siguientes configuraciones?
+dl_vmtc:confirmation_cancel=§4Cancelar
+dl_vmtc:confirmation_confirm=Confirmar
+dl_vmtc:confirmation_no_changes=§cNo se detectaron cambios en las configuraciones.
+dl_vmtc:confirmation_canceled=§cCambios de configuración cancelados.
+dl_vmtc:confirmation_applied=§a¡Configuraciones guardadas exitosamente!
+dl_vmtc:confirmation_error=§cError al guardar las configuraciones.
+dl_vmtc:confirmation_enabled=§aActivado
+dl_vmtc:confirmation_disabled=§cDesactivado
+
+##SHARED FORM HELPERS
+dl_vmtc:config_hint_performance= §7(§o§2Rendimiento§r§7)
+dl_vmtc:config_hint_ticks= §7(§o§2ticks entre lotes§r§7)
+##
+##SHARED TOGGLE STATUS
+dl_vmtc:toggle_status_active= §7(§2§lActivado§r§7)
+dl_vmtc:toggle_status_inactive= §7(§8Desactivado§r§7)
+##
+## CONFIG OPTION VALUES
+dl_vmtc:howActivate.Sneaking=Agachándote
+dl_vmtc:howActivate.Normal=Normal (Parado)
+##
+## ── TREE CAPITATOR OPTIONS ──
+dl_vmtc:axeDuration.logByLog=Tronco por Tronco
+dl_vmtc:axeDuration.justTheFirstLog=Solo el Primer Tronco
+dl_vmtc:autoReplant.Off=Desactivado
+dl_vmtc:autoReplant.FromInventory=Desde el Inventario
+dl_vmtc:autoReplant.FromGround=Desde el Suelo
+dl_vmtc:leafBreakingMode.KeepLeaves=Mantener Hojas
+dl_vmtc:leafBreakingMode.BreakLeaves=Romper Hojas
+dl_vmtc:leafBreakingMode.DelayedBreak=Rompimiento Retardado
+##
+## ── VEIN MINER OPTIONS ──
+dl_vmtc:pickDuration.blockByBlock=Bloque por Bloque
+dl_vmtc:pickDuration.justFirstBlock=Solo el Primer Bloque
+##
+##OPERATOR MENU
+dl_vmtc:op_config_title=Configuración de Modo Servidor
+
+##SERVER MODE CONFIRMATION MESSAGES
+dl_vmtc:operator_settings_confirm_title=Confirmar Configuración de Modo Servidor
+dl_vmtc:operator_settings_confirmation_question=§e¿Estás seguro de que quieres cambiar las configuraciones de modo servidor?
+dl_vmtc:server_mode_status=Modo Servidor/Reino
+dl_vmtc:operator_settings_warning=§c¡Cambiar esta configuración afecta cómo funciona el addon Vein Miner & Tree Capitator en modo multijugador!\n¡Si activas este modo, solo los operadores del mundo podrán modificar las configuraciones de este addon!\n\n
+dl_vmtc:operator_settings_canceled=§c¡Configuración de modo servidor cancelada!
+dl_vmtc:operator_settings_saved=§a¡Configuración de modo servidor guardada exitosamente!
+dl_vmtc:operator_settings_error=§c¡Error al guardar la configuración de modo servidor!
+
+##OPERATOR MESSAGES
+dl_vmtc:operator_required_title=¡Acceso Restringido!
+dl_vmtc:operator_required_message=\n§e► ¡No tienes permisos para modificar la configuración del addon!\n\n§7Solo los operadores de este mundo/servidor pueden cambiar las configuraciones.\n\n\n
+dl_vmtc:welcome_operator=§r¡Bienvenido §e%s§r! Los operadores de este mundo podrán acceder a las opciones de configuración de operador del addon Vein Miner & Tree Capitator.
+dl_vmtc:operator_permissions_info=§bAhora los operadores de este mundo pueden acceder a todas las configuraciones del addon.
+##
+##ADDON INFO
+dl_vmtc:info_addon_title=Info VM & TC
+dl_vmtc:info_addon_text=\n¡Bienvenido al addon §l§bVein Miner & Tree Capitator!§r\n\nEste addon te ayudará a cortar árboles y romper minerales de forma §o§3más rápida§r y §o§3eficiente.§r\nEs un addon completamente personalizable, con opciones de configuración como elegir cómo §o§aactivar el Vein Miner & Tree Capitator§r, si se §o§amostrará un contador de bloques§r, o si tu §o§ahacha o pico se gastará dependiendo del número de bloques cortados§r, ¡entre otras cosas!\n\n§c¿Necesita características experimentales?:§r §lNO§r\n\n§eVersión del addon:§r 4.0.1\n\nPáginas oficiales para descargar el addon: §6CurseForge§r o §aMCPEDL§r\n\nCreado por: §bDARKLEXx§r\n§9Discord:§r discord.gg/PPT2uQSvpY\n\n
+##
+##CHANGELOG
+dl_vmtc:changelog_title=Changelog VM & TC
+dl_vmtc:changelog_4.0.1=§l§6\nVersión 4.0.1:\n§r§6[!]§r Soporte para Minecraft Bedrock 26.65 y superiores.\n\n§r§eNOTA:§7 A partir de ahora, las versiones del addon seguirán este formato, por ejemplo:\n4.0.1, 4.0.2, 5.0.1, etc. > Versión de compatibilidad.\n4.1.0, 4.2.0, 5.0.0, etc. > Versión para agregar funciones, corregir errores críticos, hacer cambios al addon u otros asuntos importantes.\n\n
+dl_vmtc:changelog_4.0.0=§l§6\nVersión 4.0.0:\n§r§6[!]§r Soporte para Minecraft 26.63 y superiores.\n§r§a[+]§7 Agregado soporte para el árbol de Álamo (hojas rojas, naranjas y amarillas).\n§r§a[+]§r Agregado soporte para herramientas de Cobre.\n§r§a[+]§7 Agregada detección automática para herramientas, minerales y árboles futuros o de otros add-ons.\n§r§a[+]§r Agregada aparición de orbes de XP por cada mineral extraído con el Minero de Vetas.\n§r§b[*]§7 Corregido el botín de Fortuna y Toque de Seda en toda la veta.\n§r§b[*]§r Corregida la duplicación de ítems provocada al volver a romper el primer bloque.\n§r§b[*]§7 Corregida la pérdida de ítems en Auto-Recolección cuando el inventario está lleno.\n§r§b[*]§r Corregido el cálculo de durabilidad, Irrompibilidad y Protección de Herramienta.\n§r§b[*]§7 Corregido que el Minero de Vetas extrajera minerales distintos que están juntos.\n§r§b[*]§r Corregida la tala de Roble Pálido, conservando el Corazón de Crepitante y limpiando el musgo colgante.\n§r§b[*]§7 Corregida la detección de árboles gigantes 2x2, ramas laterales, raíces de Mangle y Auto-Replantado.\n§r§b[*]§r Corregida la mezcla de ajustes entre jugadores cuando Modo Servidor/Reino está desactivado.\n§r§e[#]§7 Mejorado el rendimiento general, reducido el lag en vetas o árboles grandes y evitados bloqueos.\n§r§e[#]§r Menús más limpios y sencillos al quitar colores en títulos y textos extra en interruptores.\n\n
+##
+## ── SHARED TOOL PROTECTION ──
+dl_vmtc:tool_protected=§cProtección de Herramienta: §f¡Tu herramienta está por romperse!
+##
+## ── TREE CAPITATOR ACTIONBAR ──
+##TREE CAPITATOR ACTIONBAR MESSAGES
+dl_vmtc:instruction_treeCap=§fMantén §l§6SHIFT §r§fpara activar el Cortador de Árboles
+dl_vmtc:activated_treeCap=§fEstado del Cortador de Árboles: §l§aActivado
+dl_vmtc:deactivated_treeCap=§fEstado del Cortador de Árboles: §l§cDesactivado
+dl_vmtc:blocks_and_leaves_cut=§l§bCortador de Árboles§r §7» §fCortaste §a%s §ftroncos y §2%s §fhojas (§e%s§f)
+
+## ── VEIN MINER ACTIONBAR ──
+##VEIN MINER ACTIONBAR MESSAGES
+dl_vmtc:instruction_veinMiner=§fMantén §l§6SHIFT §r§fpara activar el Minero de Vetas
+dl_vmtc:activated_veinMiner=§fEstado del Minero de Vetas: §l§aActivado
+dl_vmtc:deactivated_veinMiner=§fEstado del Minero de Vetas: §l§cDesactivado
+dl_vmtc:blocks_mined=§l§bMinero de Vetas§r §7» §fMinaste §a%s §fbloques de §e%s

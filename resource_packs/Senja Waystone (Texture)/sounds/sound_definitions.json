@@ -1,0 +1,140 @@
+{
+  "format_version": "1.21.100",
+  "sound_definitions": {
+    // Golden Feather
+    "item.senja_waystone:golden_feather.used": {
+      "category": "block",
+      "sounds": [
+        { "name": "sounds/note/icechime", "is3D": false, "pitch": 0.95 },
+        { "name": "sounds/note/icechime", "is3D": false, "pitch": 1.0 },
+        { "name": "sounds/note/icechime", "is3D": false, "pitch": 1.05 }
+      ],
+      "subtitle": "subtitles.item.senja_waystone:golden_feather.use"
+    },
+
+    // Return Scroll
+    "item.senja_waystone:return_scroll.used": {
+      "category": "block",
+      "sounds": [
+        { "name": "sounds/item/book/open_flip1", "is3D": false, "volume": 2 },
+        { "name": "sounds/item/book/open_flip2", "is3D": false, "volume": 2 },
+        { "name": "sounds/item/book/open_flip3", "is3D": false, "volume": 2 }
+      ],
+      "subtitle": "subtitles.item.senja_waystone:return_scroll.use"
+    },
+
+    // Waystone
+    "block.senja_waystone:waystone.create": {
+      "category": "block",
+      "sounds": [
+        { "name": "sounds/block/enchanting_table/enchant1" },
+        { "name": "sounds/block/enchanting_table/enchant2" },
+        { "name": "sounds/block/enchanting_table/enchant3" }
+      ],
+      "subtitle": "subtitles.block.senja_waystone:waystone.create"
+    },
+    "block.senja_waystone:waystone.break": {
+      "category": "block",
+      "sounds": [
+        { "name": "sounds/block/beacon/deactivate", "pitch": 0.95 },
+        { "name": "sounds/block/beacon/deactivate", "pitch": 1 },
+        { "name": "sounds/block/beacon/deactivate", "pitch": 1.05 }
+      ],
+      "subtitle": "subtitles.block.senja_waystone:waystone.break"
+    },
+    "block.senja_waystone:waystone.teleport": {
+      "category": "block",
+      "sounds": [
+        { "name": "sounds/mob/endermen/portal", "is3D": false, "pitch": 0.95 },
+        { "name": "sounds/mob/endermen/portal", "is3D": false, "pitch": 1.0 },
+        { "name": "sounds/mob/endermen/portal", "is3D": false, "pitch": 1.05 },
+
+        { "name": "sounds/mob/endermen/portal2", "is3D": false, "pitch": 0.95 },
+        { "name": "sounds/mob/endermen/portal2", "is3D": false, "pitch": 1.0 },
+        { "name": "sounds/mob/endermen/portal2", "is3D": false, "pitch": 1.05 }
+      ],
+      "subtitle": "subtitles.block.senja_waystone:waystone.teleport"
+    },
+    "block.senja_waystone:waystone.claim": {
+      "category": "block",
+      "sounds": [ { "name": "sounds/random/levelup" } ],
+      "subtitle": "subtitles.block.senja_waystone:waystone.claim"
+    },
+    "block.senja_waystone:waystone.paint": {
+      "category": "block",
+      "sounds": [ { "name": "sounds/item/dye/dye" } ],
+      "subtitle": "subtitles.block.senja_waystone:waystone.paint"
+    },
+
+    // Teleporter Pad
+    "block.senja_waystone:teleporter_pad.shard_break": {
+      "category": "block",
+      "sounds": [
+        { "name": "sounds/random/glass1" },
+        { "name": "sounds/random/glass2" },
+        { "name": "sounds/random/glass3" }
+      ],
+      "subtitle": "subtitles.block.senja_waystone:teleporter_pad.shard_break"
+    },
+    "block.senja_waystone:teleporter_pad.teleporting": {
+      "category": "block",
+      "sounds": [ { "name": "sounds/senja_waystone/teleporter_pad/teleporting" } ],
+      "subtitle": "subtitles.block.senja_waystone:teleporter_pad.teleporting"
+    },
+
+    // Warnings
+    "warn.senjacraft:levelup": {
+      "category": "warn",
+      "sounds": [ { "name": "sounds/random/levelup", "is3D": false } ],
+      "subtitle": "subtitles.warn.senjacraft:confirmed"
+    },
+    "warn.senjacraft:bass": {
+      "category": "warn",
+      "sounds": [ { "name": "sounds/note/bass", "is3D": false } ],
+      "subtitle": "subtitles.warn.senjacraft:rejected"
+    },
+    "warn.senjacraft:break": {
+      "category": "warn",
+      "sounds": [ { "name": "sounds/random/break", "is3D": false } ],
+      "subtitle": "subtitles.warn.senjacraft:canceled"
+    },
+    "warn.senjacraft:pop": {
+      "category": "warn",
+      "sounds": [ { "name": "sounds/random/pop", "is3D": false } ],
+      "subtitle": "subtitles.warn.senjacraft:pop"
+    },
+    "warn.senjacraft:orb": {
+      "category": "warn",
+      "sounds": [ { "name": "sounds/random/orb", "is3D": false } ],
+      "subtitle": "subtitles.warn.senjacraft:ping"
+    },
+    "warn.senjacraft:break_amethyst": {
+      "category": "warn",
+      "sounds": [
+        { "name": "sounds/block/amethyst/break1", "is3D": false },
+        { "name": "sounds/block/amethyst/break2", "is3D": false },
+        { "name": "sounds/block/amethyst/break3", "is3D": false },
+        { "name": "sounds/block/amethyst/break4", "is3D": false }
+      ],
+      "subtitle": "subtitles.warn.senjacraft:saved"
+    },
+    "warn.senjacraft:enchanting_table": {
+      "category": "warn",
+      "sounds": [
+        { "name": "sounds/block/enchanting_table/enchant1", "is3D": false },
+        { "name": "sounds/block/enchanting_table/enchant2", "is3D": false },
+        { "name": "sounds/block/enchanting_table/enchant3", "is3D": false }
+      ],
+      "subtitle": "subtitles.warn.senjacraft:activate"
+    },
+    "warn.senjacraft:deactive": {
+      "category": "warn",
+      "sounds": [
+        { "name": "sounds/block/beacon/deactivate", "is3D": false, "pitch": 0.95 },
+        { "name": "sounds/block/beacon/deactivate", "is3D": false, "pitch": 1 },
+        { "name": "sounds/block/beacon/deactivate", "is3D": false, "pitch": 1.05 }
+      ],
+      "subtitle": "subtitles.warn.senjacraft:deactiveted"
+    }
+  }
+}

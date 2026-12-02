@@ -1,0 +1,246 @@
+
+stonetombs.message.owner_created=Ahora eres el propietario de este mundo.
+stonetombs.message.config_not_granted=Solo el propietario puede configurar las tumbas. No se entregó ningún objeto especial.
+
+stonetombs.ui.info.tomb_nro=§7Numero de Tumba:§r
+stonetombs.message.config_denied=Solo el administrador del mundo o servidor puede abrir la Configuración de Admin. Necesitas permisos de administrador para usar esta sección.
+stonetombs.message.config_saved=Configuración de StoneTombs guardada.
+stonetombs.message.player_settings_saved=Tu configuración de StoneTombs fue guardada.
+stonetombs.message.create_failed=No se pudo crear la tumba. Tu inventario no fue movido.
+stonetombs.message.max_graves=Alcanzaste el máximo de tumbas activas. Tu inventario no fue movido.
+stonetombs.message.wrong_grave_key=Esta llave no puede abrir esa tumba.
+stonetombs.message.partial_restore=No tienes suficiente espacio en el inventario. Objetos restantes en la tumba:
+stonetombs.message.xp_restored=Experiencia recuperada:
+stonetombs.message.grave_not_found=Esa tumba ya no está registrada.
+stonetombs.message.grave_may_be_missing=No se encontró la tumba después de cargar la zona. Puede que ya haya sido recuperada o eliminada.
+stonetombs.message.teleport_failed=No se pudo teletransportar a la ubicación de la tumba.
+stonetombs.message.tracking_disabled=El seguimiento de tumbas está desactivado por el servidor.
+stonetombs.message.tracking_started=Seguimiento de tumba activado.
+stonetombs.message.tracking_stopped=Seguimiento de tumba desactivado.
+stonetombs.message.delete_load_first=Carga o teletranspórtate primero a la tumba antes de eliminarla.
+stonetombs.message.grave_deleted=La tumba y todo su contenido almacenado fueron eliminados.
+
+stonetombs.ui.back=§l§4< Volver
+stonetombs.ui.manager.title=StoneTombs - Mis Tumbas
+stonetombs.ui.manager.body=Selecciona una de tus tumbas activas.
+stonetombs.ui.manager.empty=No tienes tumbas registradas.
+stonetombs.ui.player_settings=Configuración del Jugador
+stonetombs.ui.details.title=Tumba
+stonetombs.ui.details.track=Seguir Tumba
+stonetombs.ui.details.teleport=Teletransportarse a la Tumba
+stonetombs.ui.details.info=Información de la Tumba
+stonetombs.ui.details.delete=Eliminar Tumba
+stonetombs.ui.info.title=Información de la Tumba
+stonetombs.ui.info.number=Tumba:
+stonetombs.ui.info.dimension=§7Dimensión:
+stonetombs.ui.info.coords=§7Coordenadas:§r
+stonetombs.ui.info.cause=Causa de muerte:
+stonetombs.ui.info.xp=XP almacenada:
+stonetombs.ui.delete.title=Eliminar Tumba
+stonetombs.ui.delete.warning=Esto eliminará permanentemente la tumba y todos los objetos que sigan guardados dentro. No se puede deshacer.
+stonetombs.ui.delete.confirm=Eliminar Permanentemente
+stonetombs.ui.delete.cancel=Cancelar
+stonetombs.ui.recovery.title=Recuperar Tumba
+stonetombs.ui.recovery.body=Elige qué quieres recuperar. Slots con objetos guardados:
+stonetombs.ui.recovery.all=Recuperar Todo
+stonetombs.ui.recovery.equipment=Recuperar Solo Equipamiento
+stonetombs.ui.recovery.info=Ver Información de la Tumba
+stonetombs.ui.server.general=Configuración General
+stonetombs.ui.server.recovery=Recuperación y Seguridad
+stonetombs.ui.server.access=Acceso y Limpieza
+stonetombs.ui.settings.recovery_mode=Modo de Recuperación
+stonetombs.ui.settings.preview=Mostrar información de tumbas cercanas
+stonetombs.ui.settings.safe_placement=Colocación Segura Inteligente
+stonetombs.ui.settings.void_platform=Plataforma de emergencia 4x4 automática (siempre activa)
+stonetombs.ui.settings.store_xp=Guardar experiencia del jugador en la tumba
+stonetombs.ui.settings.teleport_keys=Permitir teletransporte con la llave
+stonetombs.ui.settings.tracking=Permitir seguimiento de tumbas en tiempo real
+stonetombs.ui.settings.preview_global=Activar información de tumbas cercanas por defecto
+stonetombs.ui.settings.access_mode=Acceso a las Tumbas
+stonetombs.ui.settings.public_after=Hacer públicas las tumbas después de
+stonetombs.ui.settings.expiration=Expiración de Tumbas
+stonetombs.ui.settings.expiration_action=Cuando una tumba expire
+stonetombs.ui.settings.max_graves=Máximo de tumbas activas por jugador
+
+stonetombs.mode.original_slots=Slots Originales + Auto Equipar
+stonetombs.mode.fill_inventory=Auto Equipar + Llenar Inventario
+stonetombs.mode.drop_items=Auto Equipar + Soltar Objetos Restantes
+stonetombs.access.owner=Solo Propietario
+stonetombs.access.public_timer=Solo Propietario y Luego Pública
+stonetombs.access.everyone=Todos
+stonetombs.expiration.never=Nunca
+stonetombs.expiration.30s_test=30 Segundos (Prueba)
+stonetombs.expiration.15m=15 Minutos
+stonetombs.expiration.30m=30 Minutos
+stonetombs.expiration.1h=1 Hora
+stonetombs.expiration.6h=6 Horas
+stonetombs.expiration.12h=12 Horas
+stonetombs.expiration.24h=24 Horas
+stonetombs.expiration.3d=3 Días
+stonetombs.expiration.7d=7 Días
+stonetombs.expiration.keep=Mantener Tumba
+stonetombs.expiration.drop=Eliminar la tumba y soltar los objetos
+stonetombs.expiration.delete=Eliminar la tumba y los objetos
+stonetombs.max.unlimited=Ilimitado
+stonetombs.key.always_enchanted=Llave Encantada Siempre
+stonetombs.key.random_enchanted=Llave Encantada Aleatoria
+
+stonetombs.actionbar.tracking=Tumba
+stonetombs.actionbar.tracking_other_dimension=La tumba está en
+stonetombs.actionbar.preview=Tu Tumba
+
+stonetombs.color.default=Predeterminado
+stonetombs.color.red=Rojo
+stonetombs.color.yellow=Amarillo
+stonetombs.color.grey=Gris
+stonetombs.color.cyan=Cian
+stonetombs.color.purple=Morado
+stonetombs.color.blue=Azul
+stonetombs.color.green=Verde
+stonetombs.color.orange=Naranja
+stonetombs.color.dark_red=Rojo Oscuro
+stonetombs.color.dark_cyan=Cian Oscuro
+stonetombs.color.dark_purple=Morado Oscuro
+stonetombs.color.dark_blue=Azul Oscuro
+stonetombs.color.dark_green=Verde Oscuro
+stonetombs.color.dark_grey=Gris Oscuro
+
+stonetombs.cause.unknown=Desconocida
+stonetombs.cause.anvil=Yunque
+stonetombs.cause.blockExplosion=Explosión de bloque
+stonetombs.cause.charging=Ataque de carga
+stonetombs.cause.contact=Daño por contacto
+stonetombs.cause.drowning=Ahogamiento
+stonetombs.cause.entityAttack=Ataque de entidad
+stonetombs.cause.entityExplosion=Explosión de entidad
+stonetombs.cause.fall=Caída
+stonetombs.cause.fallingBlock=Bloque que cae
+stonetombs.cause.fire=Fuego
+stonetombs.cause.fireTick=Quemadura
+stonetombs.cause.fireworks=Fuegos artificiales
+stonetombs.cause.flyIntoWall=Choque contra una pared
+stonetombs.cause.freezing=Congelación
+stonetombs.cause.lava=Lava
+stonetombs.cause.lightning=Rayo
+stonetombs.cause.magic=Magia
+stonetombs.cause.magma=Bloque de magma
+stonetombs.cause.none=Desconocida
+stonetombs.cause.override=Otra
+stonetombs.cause.piston=Pistón
+stonetombs.cause.projectile=Proyectil
+stonetombs.cause.stalactite=Estalactita
+stonetombs.cause.stalagmite=Estalagmita
+stonetombs.cause.starve=Hambre
+stonetombs.cause.suffocation=Sofocación
+stonetombs.cause.suicide=Daño autoinfligido
+stonetombs.cause.temperature=Temperatura
+stonetombs.cause.thorns=Espinas
+stonetombs.cause.void=Vacío
+stonetombs.cause.wither=Wither
+
+body.grave.key_config=Configuración de StoneTombs
+body.grave.visual_config=Personaliza la apariencia de tus tumbas.
+body.grave.model_config=Elige el modelo utilizado por tus tumbas.
+button.grave.model_config=Modelo de Tumba
+button.grave.color_name=Color del Nombre
+button.grave.visual_config=Configuración Visual
+button.grave.random_model=Modelo Aleatorio
+button.grave.model_select=Modelo de Tumba
+responce.grave.random_model=Modelo aleatorio de tumba seleccionado.
+responce.grave.model=Modelo de tumba seleccionado:
+responce.grave.color_name=Color del nombre de la tumba actualizado.
+dropdown.grave.color_name=Color del Nombre de la Tumba
+dropdown.grave.key_mode=Modo de Llave de Tumba
+options.config.name=Mostrar nombre del jugador en la tumba
+options.config.show_chat=Mostrar coordenadas de la tumba en el chat
+options.config.show_key=Mostrar coordenadas de la tumba en la llave
+options.config.lose=Las llaves pueden perderse al morir
+options.config.inv=Crear tumbas con inventario vacío
+options.config.zombie=Probabilidad de generar un zombi al abrir una tumba
+options.config.bones=Soltar huesos al abrir una tumba
+action.graves.empty=No se creó una tumba porque no tenías objetos ni experiencia para almacenar.
+action.players.no_key=Necesitas una llave de StoneTombs para abrir esta tumba.
+action.players.death=Tu tumba fue creada en: 
+
+stonetombs.ui.player_settings.body=Configura la apariencia de tus propias tumbas y cómo se recuperan los objetos.
+
+stonetombs.ui.player_settings.recovery=Preferencias de Recuperación
+
+stonetombs.dimension.overworld=§5Mundo Normal§r
+
+stonetombs.dimension.nether=Nether
+
+stonetombs.dimension.end=El End
+
+stonetombs.item.config_key=§l§bLlave de Configuración
+
+stonetombs.item.grave_key=§l§cLlave de Tumba
+
+stonetombs.item.multi_key=§l§dLlave Múltiple§r§7 - Gestor de Tumbas
+
+stonetombs.time.30s=30 Segundos
+stonetombs.time.1m=1 Minuto
+stonetombs.time.5m=5 Minutos
+stonetombs.time.15m=15 Minutos
+stonetombs.time.30m=30 Minutos
+stonetombs.time.60m=60 Minutos
+stonetombs.unit.meter_short=m
+stonetombs.unit.xp_short=XP
+
+stonetombs.ui.info.age=Antigüedad:
+stonetombs.ui.info.items=Slots con objetos guardados:
+stonetombs.ui.settings.teleport_cost=Costo de niveles de XP por teletransporte
+stonetombs.teleport_cost.free=Gratis
+stonetombs.teleport_cost.1=1 Nivel
+stonetombs.teleport_cost.3=3 Niveles
+stonetombs.teleport_cost.5=5 Niveles
+stonetombs.teleport_cost.10=10 Niveles
+stonetombs.message.teleport_cost_missing=Necesitas esta cantidad de niveles de XP para teletransportarte:
+stonetombs.time.seconds=segundos
+stonetombs.time.minutes=minutos
+stonetombs.time.hours=horas
+stonetombs.time.days=días
+stonetombs.cause.campfire=Fogata
+stonetombs.cause.maceSmash=Golpe de maza
+stonetombs.cause.ramAttack=Embestida
+stonetombs.cause.selfDestruct=Autodestrucción
+stonetombs.cause.sonicBoom=Estallido sónico
+stonetombs.cause.soulCampfire=Fogata de almas
+
+stonetombs.ui.config_hub.body=Elige la sección que quieres abrir.
+stonetombs.ui.config_hub.admin=Configuración de Admin
+stonetombs.ui.config_hub.personal=Configuración Personal
+stonetombs.ui.admin.body=Configuración global de StoneTombs para el mundo o servidor. Solo el propietario del mundo/servidor o un operador puede cambiar estas opciones.
+stonetombs.ui.personal_config.body=Administra tus tumbas y configura tus preferencias personales de StoneTombs.
+stonetombs.ui.personal.grave_manager=Gestor de Tumbas
+stonetombs.message.admin_config_denied=Solo un Operador o el dueño del mundo registrado por una versión anterior de StoneTombs puede abrir la Configuración de Admin. Si este es un mundo nuevo y eres el anfitrión, cambia tu permiso de jugador a Operador para usar esta sección.
+
+stonetombs.message.teleport_disabled=El teletransporte a tumbas está desactivado por el servidor.
+stonetombs.message.key_not_enchanted=Esta Llave de Tumba no está encantada y no puede teletransportarte. Agáchate y úsala para seguir tu tumba.
+stonetombs.message.manager_teleport_random=El teletransporte desde Configuración Personal no está disponible mientras esté activo el modo Llave Encantada Aleatoria. Usa la Llave de Tumba encantada si recibiste una.
+
+stonetombs.ui.guide.button=Ayuda y Guía
+stonetombs.ui.guide.body=Aprende qué hace cada opción disponible desde la Llave de Configuración. Elige un tema.
+stonetombs.ui.guide.basics=Conceptos de la Llave de Configuración
+stonetombs.ui.guide.keys=Llaves de Tumba, Teletransporte y Seguimiento
+stonetombs.ui.guide.basics_body=§l§bConceptos de la Llave de Configuración§r\n\nTodos los jugadores reciben la Llave de Configuración. Al usarla se abren tres secciones:\n§eConfiguración de Admin§r - Ajustes globales del mundo/servidor. Solo jugadores con permisos de administrador u operador pueden cambiarlos.\n§aConfiguración Personal§r - Tus propias tumbas y preferencias. Disponible para todos.\n§bAyuda y Guía§r - Explica todas las opciones.\n\nLa Llave de Configuración también puede funcionar como llave maestra de tumbas, pero solo para administradores.
+stonetombs.ui.guide.personal_body=§l§aConfiguración Personal§r\n\n§eGestor de Tumbas§r - Muestra hasta 20 de tus tumbas activas más recientes. Selecciona una para seguirla, teletransportarte cuando esté permitido, ver su información o eliminarla permanentemente.\n\n§ePreferencias de Recuperación§r - Elige cómo regresan los objetos al recuperar una tumba y si se muestra la vista previa de tumbas cercanas.\n\n§eConfiguración Visual§r - Elige un modelo de tumba aleatorio o específico y el color del nombre de tu tumba.
+stonetombs.ui.guide.admin_body=§l§cConfiguración de Admin§r\n\nSolo administradores u operadores pueden cambiar estos ajustes.\n\n§eConfiguración General§r\n- Modo de Llave de Tumba: Siempre Encantada o Encantada Aleatoria.\n- Mostrar el nombre del jugador en la tumba.\n- Mostrar coordenadas de la tumba en el chat.\n- Mostrar coordenadas en las Llaves de Tumba.\n- Elegir si las llaves pueden perderse al morir.\n- Permitir tumbas con inventario vacío.\n- Probabilidad opcional de zombi y huesos al abrir tumbas.\n\n§eRecuperación y Seguridad§r\n- Porcentaje de XP almacenada.\n- Activar o desactivar teletransporte con Llave de Tumba.\n- Costo de niveles de XP por teletransporte.\n- Activar seguimiento y vista previa de tumbas cercanas.\n\nLa colocación segura ya no es una opción activable. StoneTombs siempre busca primero un lugar natural seguro y crea automáticamente una plataforma de emergencia de 4x4 solo cuando no puede encontrar ningún lugar seguro.\n\n§eAcceso y Limpieza§r\n- Quién puede abrir las tumbas.\n- Retraso antes de hacerlas públicas.\n- Tiempo y acción de expiración.\n- Máximo de tumbas activas por jugador.
+stonetombs.ui.guide.recovery_body=§l§6Modos de Recuperación§r\n\n§eSlots Originales + Auto Equipar§r - El equipamiento vuelve a sus slots y los objetos del inventario intentan regresar exactamente a los slots que ocupaban antes de morir. Si un slot está ocupado, StoneTombs usa otro espacio disponible.\n\n§eAuto Equipar + Llenar Inventario§r - Primero se restaura el equipamiento y luego los demás objetos se compactan en espacios disponibles sin conservar sus posiciones originales.\n\n§eAuto Equipar + Soltar Objetos Restantes§r - Se restaura el equipamiento cuando es posible y los demás objetos se sueltan cerca de la tumba en lugar de entrar al inventario.\n\nAgáchate + golpea una tumba con su llave para abrir el menú de recuperación y poder recuperar solo el equipamiento.
+stonetombs.ui.guide.keys_body=§l§dLlaves de Tumba, Teletransporte y Seguimiento§r\n\n§eSiempre Encantada§r - Cada tumba entrega una Llave de Tumba encantada y esa llave puede teletransportar cuando el servidor permite el teletransporte.\n\n§eEncantada Aleatoria§r - La mayoría de las llaves son normales y no pueden teletransportar; solo la llave encantada puede hacerlo. El botón de teletransporte de Configuración Personal también queda deshabilitado en este modo para no saltarse la probabilidad aleatoria.\n\nSi el teletransporte con llaves está desactivado globalmente, ninguna llave puede teletransportar.\n\n§eControles§r\n- Usar una Llave de Tumba encantada: teletransportarse a su tumba cuando esté permitido.\n- Agacharse + usar una Llave de Tumba: iniciar o detener el seguimiento.\n- Golpear la tumba con su llave: recuperar usando tu Modo de Recuperación.\n- Agacharse + golpear: abrir el menú de recuperación.\n\nEl seguimiento muestra distancia y dirección en la barra de acción.
+stonetombs.ui.guide.access_body=§l§5Acceso y Limpieza§r\n\n§eSolo Propietario§r - Solo el dueño de la tumba puede abrirla.\n§ePropietario y Luego Pública§r - La tumba empieza privada y se vuelve pública después del tiempo configurado. Los tiempos disponibles incluyen 30 segundos, 1, 5, 15, 30 o 60 minutos. El tiempo configurado solo afecta a este modo de acceso.\n§eTodos§r - La tumba es pública inmediatamente, por lo que el tiempo para hacerla pública se ignora.\n\nCuando una tumba de Propietario y Luego Pública termina su temporizador, su dueño recibe un mensaje en el chat indicando el número de tumba, coordenadas y dimensión, además de un sonido de aviso. La notificación se envía una sola vez por tumba.\n\n§eExpiración de Tumbas§r - Elige cuánto tiempo permanecen activas las tumbas. Los tiempos disponibles son Nunca, 30 Segundos (Prueba), 15 Minutos, 30 Minutos, 1 Hora, 6 Horas, 12 Horas, 24 Horas, 3 Días y 7 Días. Si hay una acción de expiración real activada, el dueño conectado recibe un aviso aproximadamente 5 minutos antes en los tiempos normales, indicando el número de tumba, coordenadas y dimensión. El modo de prueba de 30 segundos avisa aproximadamente 10 segundos antes de expirar. Cuando la tumba cargada finalmente expira, el dueño conectado recibe otro mensaje indicando exactamente cuál expiró y se reproduce un sonido.\n- §fMantener Tumba§r: la tumba no se elimina al llegar al tiempo configurado.\n- §fEliminar la tumba y soltar los objetos§r: la tumba desaparece y todos los objetos guardados se sueltan en su ubicación.\n- §fEliminar la tumba y los objetos§r: la tumba desaparece y todos los objetos guardados se eliminan permanentemente.\n\nLos avisos de expiración solo se envían si el dueño está conectado; StoneTombs no los entrega después si estaba desconectado.\n\n§eMáximo de Tumbas§r - Limita cuántas tumbas activas puede tener cada jugador al mismo tiempo.
+
+stonetombs.ui.guide.public_graves=Tumbas Públicas y Llaves
+stonetombs.ui.guide.safe_placement=Colocación Segura de Tumbas
+stonetombs.ui.guide.safe_placement_body=§l§aColocación Segura de Tumbas§r\n\nEste sistema de seguridad está §lpermanentemente activo§r y no se puede desactivar.\n\n§e1. Primero busca§r - Cuando mueres, StoneTombs busca primero alrededor y en alturas adecuadas un suelo natural donde la tumba pueda existir de forma segura. Evita lava, espacios vacíos peligrosos y lugares donde la tumba no tendría un suelo estable.\n\n§e2. Usa terreno natural cuando sea posible§r - Si encuentra una posición válida, la tumba aparece allí y StoneTombs no crea ninguna plataforma.\n\n§e3. Plataforma de emergencia automática§r - Solo si no puede encontrar ningún lugar natural seguro, StoneTombs genera una plataforma de emergencia de §l4x4§r y coloca la tumba de forma segura sobre ella.\n\nEste comportamiento es automático porque permitir desactivar la colocación segura o su sistema de emergencia podría hacer que las tumbas caigan al vacío o no se generen correctamente.
+stonetombs.ui.guide.public_graves_body=§l§bTumbas Públicas y Llaves de Tumba§r\n\n§eSolo Propietario§r - La tumba permanece privada. El dueño debe usar la Llave de Tumba correcta para recuperarla.\n\n§ePropietario y Luego Pública§r - Antes de que termine el temporizador, solo el dueño puede recuperarla con la Llave de Tumba correcta. El temporizador puede configurarse en 30 segundos, 1, 5, 15, 30 o 60 minutos. Cuando termina el tiempo, la tumba se vuelve pública y cualquier jugador puede recuperarla con la mano vacía. En ese momento, el dueño recibe una sola notificación en el chat con el número de tumba, coordenadas y dimensión, además de un sonido de aviso. Si el dueño estaba desconectado cuando terminó el tiempo, recibirá el aviso al volver mientras esa tumba siga activa.\n\n§eTodos§r - La tumba es pública inmediatamente. Cualquier jugador puede recuperarla con la mano vacía desde el principio, por lo que no necesita un aviso de "se volvió pública".\n\n§e¿Qué pasa con la Llave de Tumba del dueño?§r\nEl dueño sigue recibiendo la Llave de Tumba aunque la tumba sea pública. La llave sigue sirviendo para ver coordenadas, usar el seguimiento y teletransportarse cuando esté permitido. No es necesaria para abrir una tumba pública.\n\nSi otro jugador recupera por completo una tumba pública, la tumba se elimina. Si el dueño está conectado, StoneTombs también elimina su Llave de Tumba correspondiente. Si está desconectado, la llave antigua queda inválida y al usarla indicará que la tumba ya no existe.\n\n§eImportante§r - Las tumbas públicas deben abrirse con la mano vacía, salvo que uses la Llave de Tumba correcta o una Config Key de administrador. Las llaves de otras tumbas nunca funcionan como llaves universales.
+stonetombs.message.grave_became_public=§e¡Una de tus tumbas ahora es pública!§r Cualquier jugador puede recuperarla con la mano vacía:
+stonetombs.message.public_empty_hand=Esta tumba es pública. Vacía tu mano para recuperarla.
+stonetombs.message.grave_recovered_by_other=Tu tumba fue recuperada por completo por:
+
+stonetombs.message.grave_expiration_warning=§6Aviso: una de tus tumbas va a expirar en aproximadamente 5 minutos:
+stonetombs.message.grave_expiration_warning_test=§6Aviso: una de tus tumbas va a expirar en aproximadamente 10 segundos:
+
+stonetombs.message.grave_expired_drop=§cUna de tus tumbas expiró.§r La tumba se eliminó y los objetos guardados se soltaron en su ubicación:
+
+stonetombs.message.grave_expired_delete=§cUna de tus tumbas expiró.§r La tumba y todos los objetos guardados se eliminaron permanentemente:

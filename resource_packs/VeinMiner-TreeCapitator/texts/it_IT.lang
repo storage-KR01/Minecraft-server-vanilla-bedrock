@@ -1,0 +1,137 @@
+## ══════════════════════════════════════════════════════════
+## SHARED SECTION
+## ══════════════════════════════════════════════════════════
+##Menu Configs
+dl_vmtc:configs_menu=Vein Miner & Tree Cap\nMenu di Configurazione
+##
+##FORM BUTTONS
+dl_vmtc:form_title=Menu VM & TC
+dl_vmtc:form_body_welcome=Benvenuto in §eVein Miner & Tree Capitator!§r\nPuoi usare i pulsanti qui sotto per navigare nel menu.
+dl_vmtc:form_button_1=Informazioni del Componente Aggiuntivo
+dl_vmtc:form_button_2=Configurazione del Componente Aggiuntivo
+dl_vmtc:form_button_3=Registro delle Modifiche del Componente Aggiuntivo
+dl_vmtc:form_button_4=§4Esci dal Menu
+dl_vmtc:back_button=§4Indietro
+##
+##CONFIG BUTTONS
+dl_vmtc:config_title=Menu di Configurazione VM & TC
+dl_vmtc:config_body_select=\nScegli cosa vuoi configurare:
+dl_vmtc:config_button_1=Configurazioni Globali
+dl_vmtc:config_button_2=Configurazioni del Tagliatore di Alberi
+dl_vmtc:config_button_3=Configurazioni del Minatore di Vene
+dl_vmtc:operator_settings_button=Impostazioni Modalità Server
+##
+##CONFIG WINDOW TITLES
+dl_vmtc:config_global_title=Configurazione Globale
+dl_vmtc:config_treecap_title=Configurazione del Tagliatore di Alberi
+dl_vmtc:config_veinminer_title=Configurazione del Minatore di Vene
+##
+
+##GLOBAL CONFIG
+dl_vmtc:config_global_howActivate=Modalità di Attivazione
+dl_vmtc:config_global_batchDelaySpeed=Velocità di Ritardo tra Lotti
+dl_vmtc:config_global_activationText=Testo Informativo
+dl_vmtc:config_global_blocksCounter=Contatore di Blocchi
+dl_vmtc:config_global_toolProtection=Protezione Strumento
+##
+## ══════════════════════════════════════════════════════════
+## TREE CAPITATOR SECTION
+## ══════════════════════════════════════════════════════════
+##TREE CAPITATOR CONFIG
+dl_vmtc:config_treecap_axeDuration=Durabilità dell'Ascia
+dl_vmtc:config_treecap_autoReplant=Auto-Ripiantamento
+dl_vmtc:config_treecap_leafBreakingMode=Modalità di Rottura delle Foglie
+dl_vmtc:config_treecap_decaySpeed=Velocità di Decomposizione
+dl_vmtc:config_treecap_decaySpeed_hint=Modalità di Rottura Ritardata
+dl_vmtc:config_treecap_logsPerBatch=Tronchi per Lotto
+
+## ══════════════════════════════════════════════════════════
+## VEIN MINER SECTION
+## ══════════════════════════════════════════════════════════
+##VEIN MINER CONFIG
+dl_vmtc:config_veinminer_pickDuration=Durabilità del Piccone
+dl_vmtc:config_veinminer_maxBlocks=Massimo di Blocchi
+dl_vmtc:config_veinminer_blocksPerBatch=Blocchi per Lotto
+dl_vmtc:config_veinminer_autoPickup=Raccolto Automatico
+##
+##CONFIRMATION SYSTEM
+dl_vmtc:confirmation_title=Conferma Impostazioni
+dl_vmtc:confirmation_question=§eSei sicuro di voler applicare le seguenti impostazioni?
+dl_vmtc:confirmation_cancel=§4Annulla
+dl_vmtc:confirmation_confirm=Conferma
+dl_vmtc:confirmation_no_changes=§cNessun cambiamento nelle impostazioni rilevato.
+dl_vmtc:confirmation_canceled=§cCambiamenti delle impostazioni annullati.
+dl_vmtc:confirmation_applied=§aImpostazioni salvate con successo!
+dl_vmtc:confirmation_error=§cErrore nel salvare le impostazioni.
+dl_vmtc:confirmation_enabled=§aAttivato
+dl_vmtc:confirmation_disabled=§cDisattivato
+
+##SHARED FORM HELPERS
+dl_vmtc:config_hint_performance= §7(§o§2Prestazioni§r§7)
+dl_vmtc:config_hint_ticks= §7(§o§2tick tra lotti§r§7)
+##
+##SHARED TOGGLE STATUS
+dl_vmtc:toggle_status_active= §7(§2§lAttivato§r§7)
+dl_vmtc:toggle_status_inactive= §7(§8Disattivato§r§7)
+##
+## CONFIG OPTION VALUES
+dl_vmtc:howActivate.Sneaking=Accovacciandosi
+dl_vmtc:howActivate.Normal=Normale (In piedi)
+##
+## ── TREE CAPITATOR OPTIONS ──
+dl_vmtc:axeDuration.logByLog=Tronco per Tronco
+dl_vmtc:axeDuration.justTheFirstLog=Solo il Primo Tronco
+dl_vmtc:autoReplant.Off=Disattivato
+dl_vmtc:autoReplant.FromInventory=Dall'Inventario
+dl_vmtc:autoReplant.FromGround=Dal Terreno
+dl_vmtc:leafBreakingMode.KeepLeaves=Mantieni Foglie
+dl_vmtc:leafBreakingMode.BreakLeaves=Rompi Foglie
+dl_vmtc:leafBreakingMode.DelayedBreak=Rottura Ritardata
+##
+## ── VEIN MINER OPTIONS ──
+dl_vmtc:pickDuration.blockByBlock=Blocco per Blocco
+dl_vmtc:pickDuration.justFirstBlock=Solo il Primo Blocco
+##
+##OPERATOR MENU
+dl_vmtc:op_config_title=Impostazioni Modalità Server
+
+##SERVER MODE CONFIRMATION MESSAGES
+dl_vmtc:operator_settings_confirm_title=Conferma Impostazioni Modalità Server
+dl_vmtc:operator_settings_confirmation_question=§eSei sicuro di voler cambiare le impostazioni della modalità server?
+dl_vmtc:server_mode_status=Modalità Server/Regno
+dl_vmtc:operator_settings_warning=§cCambiare questa impostazione influisce su come funziona il componente aggiuntivo Vein Miner & Tree Capitator in modalità multiplayer!\nSe attivi questa modalità, solo gli operatori del mondo potranno modificare le impostazioni di questo componente aggiuntivo!\n\n
+dl_vmtc:operator_settings_canceled=§cImpostazioni della modalità server annullate!
+dl_vmtc:operator_settings_saved=§aImpostazioni della modalità server salvate con successo!
+dl_vmtc:operator_settings_error=§cErrore nel salvare le impostazioni della modalità server!
+
+##OPERATOR MESSAGES
+dl_vmtc:operator_required_title=Accesso Limitato!
+dl_vmtc:operator_required_message=\n§e► Non hai il permesso di modificare la configurazione del componente aggiuntivo!\n\n§7Solo gli operatori di questo mondo/server possono cambiare le impostazioni di configurazione.\n\n\n
+dl_vmtc:welcome_operator=§rBenvenuto §e%s§r! Gli operatori di questo mondo potranno accedere alle opzioni di configurazione dell'operatore del componente aggiuntivo Vein Miner & Tree Capitator.
+dl_vmtc:operator_permissions_info=§bOra gli operatori di questo mondo possono accedere a tutte le configurazioni del componente aggiuntivo.
+##
+##ADDON INFO
+dl_vmtc:info_addon_title=Info VM & TC
+dl_vmtc:info_addon_text=\nBenvenuto nel componente aggiuntivo §l§bVein Miner & Tree Capitator!§r\n\nQuesto componente aggiuntivo ti aiuterà a tagliare alberi e rompere minerali in modo §o§3più veloce§r ed §o§3efficiente.§r\nÈ un componente aggiuntivo completamente personalizzabile, con opzioni di configurazione come scegliere come §o§aattivare il Vein Miner & Tree Capitator§r, se verrà §o§avisualizzato un contatore di blocchi§r, o se la tua §o§aascia o piccone si consumerà a seconda del numero di blocchi tagliati§r, tra le altre cose!\n\n§cRichiede funzionalità sperimentali?:§r §lNO§r\n\n§eVersione del componente aggiuntivo:§r 4.0.1\n\nPagine ufficiali per scaricare il componente aggiuntivo: §6CurseForge§r o §aMCPEDL§r\n\nCreato da: §bDARKLEXx§r\n§9Discord:§r discord.gg/PPT2uQSvpY\n\n
+##
+##CHANGELOG
+dl_vmtc:changelog_title=Registro delle Modifiche VM & TC
+dl_vmtc:changelog_4.0.1=§l§6\nVersione 4.0.1:\n§r§6[!]§r Supporto per Minecraft Bedrock 26.65 e superiori.\n\n§r§eNOTA:§7 D'ora in poi, le versioni del componente aggiuntivo seguiranno questo formato, ad esempio:\n4.0.1, 4.0.2, 5.0.1, ecc. > Versione di compatibilità.\n4.1.0, 4.2.0, 5.0.0, ecc. > Versione per aggiungere funzionalità, correggere bug critici, apportare modifiche al componente aggiuntivo o altre questioni importanti.\n\n
+dl_vmtc:changelog_4.0.0=§l§6\nVersione 4.0.0:\n§r§6[!]§r Supporto per Minecraft 26.63 e superiori.\n§r§a[+]§7 Aggiunto supporto per l'albero di Pioppo (foglie rosse, arancioni e gialle).\n§r§a[+]§r Aggiunto supporto per gli strumenti in Rame.\n§r§a[+]§7 Aggiunto rilevamento automatico per strumenti, minerali e alberi futuri o di altri add-on.\n§r§a[+]§r Aggiunte sfere di esperienza per ogni minerale estratto con il Minatore di Vene.\n§r§b[*]§7 Corretto il bottino di Fortuna e Tocco di Velluto su tutta la vena.\n§r§b[*]§r Corretta la duplicazione di oggetti causata dalla doppia rottura del primo blocco.\n§r§b[*]§7 Corretta la perdita di oggetti in Raccolto Automatico a inventario pieno.\n§r§b[*]§r Corretto il calcolo della durabilità, Indistruttibilità e Protezione Strumento.\n§r§b[*]§7 Corretto il Minatore di Vene che rompeva altri minerali adiacenti alla vena.\n§r§b[*]§r Corretto il taglio della Quercia Pallida, preservando il Cuore di Scricchio e pulendo il muschio pendente.\n§r§b[*]§7 Corretto il rilevamento di grandi alberi 2x2, rami laterali, radici di Mangrovia e Auto-Ripiantamento.\n§r§b[*]§r Corretta la condivisione errata delle impostazioni tra giocatori senza Modalità Server/Regno.\n§r§e[#]§7 Migliorate le prestazioni generali, ridotto il lag su vene e alberi grandi ed evitati blocchi.\n§r§e[#]§r Menu più puliti e semplici senza colori superflui nei titoli o testi extra negli interruttori.\n\n
+##
+## ── SHARED TOOL PROTECTION ──
+dl_vmtc:tool_protected=§cProtezione Strumento: §fIl tuo strumento sta per rompersi!
+##
+## ── TREE CAPITATOR ACTIONBAR ──
+##TREE CAPITATOR ACTIONBAR MESSAGES
+dl_vmtc:instruction_treeCap=§fTieni §l§6MAIUSC §r§fper attivare il Tagliatore di Alberi
+dl_vmtc:activated_treeCap=§fStato del Tagliatore di Alberi: §l§aAttivato
+dl_vmtc:deactivated_treeCap=§fStato del Tagliatore di Alberi: §l§cDisattivato
+dl_vmtc:blocks_and_leaves_cut=§l§bTagliatore di Alberi§r §7» §fTagliati §a%s §ftronchi e §2%s §ffoglie (§e%s§f)
+
+## ── VEIN MINER ACTIONBAR ──
+##VEIN MINER ACTIONBAR MESSAGES
+dl_vmtc:instruction_veinMiner=§fTieni §l§6MAIUSC §r§fper attivare il Minatore di Vene
+dl_vmtc:activated_veinMiner=§fStato del Minatore di Vene: §l§aAttivato
+dl_vmtc:deactivated_veinMiner=§fStato del Minatore di Vene: §l§cDisattivato
+dl_vmtc:blocks_mined=§l§bMinatore di Vene§r §7» §fEstratti §a%s §fblocchi di §e%s

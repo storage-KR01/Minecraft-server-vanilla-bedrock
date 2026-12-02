@@ -1,0 +1,137 @@
+## ══════════════════════════════════════════════════════════
+## SHARED SECTION
+## ══════════════════════════════════════════════════════════
+##Menu Configs
+dl_vmtc:configs_menu=Vein Miner & Tree Cap\nConfigs Menu
+##
+##FORM BUTTONS
+dl_vmtc:form_title=VM & TC Menu
+dl_vmtc:form_body_welcome=Welcome to §eVein Miner & Tree Capitator!§r\nYou can use the buttons below to navigate the menu.
+dl_vmtc:form_button_1=Addon Info
+dl_vmtc:form_button_2=Addon Configuration
+dl_vmtc:form_button_3=Addon Changelog
+dl_vmtc:form_button_4=§4Exit Menu
+dl_vmtc:back_button=§4Back
+##
+##CONFIG BUTTONS
+dl_vmtc:config_title=VM & TC Config Menu
+dl_vmtc:config_body_select=\nChoose what you want to configure:
+dl_vmtc:config_button_1=Global Configs
+dl_vmtc:config_button_2=Tree Capitator Configs
+dl_vmtc:config_button_3=Vein Miner Configs
+dl_vmtc:operator_settings_button=Server Mode Settings
+##
+##CONFIG WINDOW TITLES
+dl_vmtc:config_global_title=Global Configuration
+dl_vmtc:config_treecap_title=Tree Capitator Configuration
+dl_vmtc:config_veinminer_title=Vein Miner Configuration
+##
+
+##GLOBAL CONFIG
+dl_vmtc:config_global_howActivate=Activation Mode
+dl_vmtc:config_global_batchDelaySpeed=Batch Delay Speed
+dl_vmtc:config_global_activationText=Information Text
+dl_vmtc:config_global_blocksCounter=Blocks Counter
+dl_vmtc:config_global_toolProtection=Tool Protection
+##
+## ══════════════════════════════════════════════════════════
+## TREE CAPITATOR SECTION
+## ══════════════════════════════════════════════════════════
+##TREE CAPITATOR CONFIG
+dl_vmtc:config_treecap_axeDuration=Axe Durability
+dl_vmtc:config_treecap_autoReplant=Auto-Replant
+dl_vmtc:config_treecap_leafBreakingMode=Leaves Breaking Mode
+dl_vmtc:config_treecap_decaySpeed=Decay Speed
+dl_vmtc:config_treecap_decaySpeed_hint=Delayed Break Mode
+dl_vmtc:config_treecap_logsPerBatch=Logs Per Batch
+
+## ══════════════════════════════════════════════════════════
+## VEIN MINER SECTION
+## ══════════════════════════════════════════════════════════
+##VEIN MINER CONFIG
+dl_vmtc:config_veinminer_pickDuration=Pickaxe Durability
+dl_vmtc:config_veinminer_maxBlocks=Maximum Blocks
+dl_vmtc:config_veinminer_blocksPerBatch=Blocks Per Batch
+dl_vmtc:config_veinminer_autoPickup=Auto-Pickup
+##
+##CONFIRMATION SYSTEM
+dl_vmtc:confirmation_title=Confirm Settings
+dl_vmtc:confirmation_question=§eAre you sure you want to apply the following settings?
+dl_vmtc:confirmation_cancel=§4Cancel
+dl_vmtc:confirmation_confirm=Confirm
+dl_vmtc:confirmation_no_changes=§cNo settings changes detected.
+dl_vmtc:confirmation_canceled=§cSettings changes canceled.
+dl_vmtc:confirmation_applied=§aSettings saved successfully!
+dl_vmtc:confirmation_error=§cError saving settings.
+dl_vmtc:confirmation_enabled=§aEnabled
+dl_vmtc:confirmation_disabled=§cDisabled
+
+##SHARED FORM HELPERS
+dl_vmtc:config_hint_performance= §7(§o§2Performance§r§7)
+dl_vmtc:config_hint_ticks= §7(§o§2ticks between batches§r§7)
+##
+##SHARED TOGGLE STATUS
+dl_vmtc:toggle_status_active= §7(§2§lActivated§r§7)
+dl_vmtc:toggle_status_inactive= §7(§8Disabled§r§7)
+##
+## CONFIG OPTION VALUES
+dl_vmtc:howActivate.Sneaking=Sneaking
+dl_vmtc:howActivate.Normal=Normal (Standing)
+##
+## ── TREE CAPITATOR OPTIONS ──
+dl_vmtc:axeDuration.logByLog=Log By Log
+dl_vmtc:axeDuration.justTheFirstLog=Just The First Log
+dl_vmtc:autoReplant.Off=Off
+dl_vmtc:autoReplant.FromInventory=From Inventory
+dl_vmtc:autoReplant.FromGround=From Ground
+dl_vmtc:leafBreakingMode.KeepLeaves=Keep Leaves
+dl_vmtc:leafBreakingMode.BreakLeaves=Break Leaves
+dl_vmtc:leafBreakingMode.DelayedBreak=Delayed Break
+##
+## ── VEIN MINER OPTIONS ──
+dl_vmtc:pickDuration.blockByBlock=Block By Block
+dl_vmtc:pickDuration.justFirstBlock=Just The First Block
+##
+##OPERATOR MENU
+dl_vmtc:op_config_title=Server Mode Settings
+
+##SERVER MODE CONFIRMATION MESSAGES
+dl_vmtc:operator_settings_confirm_title=Confirm Server Mode Settings
+dl_vmtc:operator_settings_confirmation_question=§eAre you sure you want to change the server mode settings?
+dl_vmtc:server_mode_status=Server/Realm Mode
+dl_vmtc:operator_settings_warning=§cChanging this setting affects how the Vein Miner & Tree Capitator add-on works in multiplayer mode!\nIf you enable this mode, only world operators will be able to modify this add-on's configurations!\n\n
+dl_vmtc:operator_settings_canceled=§cServer mode settings canceled!
+dl_vmtc:operator_settings_saved=§aServer mode settings saved successfully!
+dl_vmtc:operator_settings_error=§cError saving server mode settings!
+
+##OPERATOR MESSAGES
+dl_vmtc:operator_required_title=Access Restricted!
+dl_vmtc:operator_required_message=\n§e► You do not have permission to modify the addon configuration!\n\n§7Only operators of this world/server can change the configuration settings.\n\n\n
+dl_vmtc:welcome_operator=§rWelcome §e%s§r! World operators will be able to access the operator configuration options of the Vein Miner & Tree Capitator add-on.
+dl_vmtc:operator_permissions_info=§bNow world operators can access all configurations of the add-on.
+##
+##ADDON INFO
+dl_vmtc:info_addon_title=VM & TC Info
+dl_vmtc:info_addon_text=\nWelcome to the §l§bVein Miner & Tree Capitator add-on!§r\n\nThis addon will help you cut down trees and break down the minerals §o§3faster§r and more §o§3efficiently.§r\nIt's a fully customizable addon, with configuration options such as choosing how to §o§aactivate the Vein Miner & Tree Capitator§r, whether a §o§ablock counter will be displayed§r, or whether your §o§aaxe or your pickaxe will deplete depending on the number of blocks cut§r, among other things!\n\n§cNeed experimental features?:§r §lNO§r\n\n§eVersion of the add-on:§r 4.0.1\n\nOfficials pages to download the add-on: §6CurseForge§r or §aMCPEDL§r\n\nCreated by: §bDARKLEXx§r\n§9Discord:§r discord.gg/PPT2uQSvpY\n\n
+##
+##CHANGELOG
+dl_vmtc:changelog_title=VM & TC Changelog
+dl_vmtc:changelog_4.0.1=§l§6\nVersion 4.0.1:\n§r§6[!]§r Support for Minecraft Bedrock 26.65 and higher.\n\n§r§eNOTE:§7 From now on, the addon versions will follow this format, for example:\n4.0.1, 4.0.2, 5.0.1, etc. > Compatibility version.\n4.1.0, 4.2.0, 5.0.0, etc. > Version for adding features, fixing critical bugs, making changes to the addon, or other important matters.\n\n
+dl_vmtc:changelog_4.0.0=§l§6\nVersion 4.0.0:\n§r§6[!]§r Support for Minecraft 26.63 and higher.\n§r§a[+]§7 Added Poplar tree support (red, orange & yellow leaves).\n§r§a[+]§r Added Copper tool tier support.\n§r§a[+]§7 Added auto-detection for future vanilla & add-on tools, ores and trees.\n§r§a[+]§r Added XP orb drops for every ore block broken by Vein Miner.\n§r§b[*]§7 Fixed Fortune and Silk Touch drops across the entire vein.\n§r§b[*]§r Fixed item duplication caused by re-breaking the first block.\n§r§b[*]§7 Fixed Auto-Pickup losing items when your inventory is full.\n§r§b[*]§r Fixed durability calculation, Unbreaking sync and Tool Protection.\n§r§b[*]§7 Fixed Vein Miner breaking different ore types touching each other.\n§r§b[*]§r Fixed Pale Oak felling while keeping Creaking Hearts intact and clearing hanging moss.\n§r§b[*]§7 Fixed 2x2 giant tree detection, side branches, Mangrove roots and Auto-Replant.\n§r§b[*]§r Fixed per-player settings mixing when Server/Realm Mode is disabled.\n§r§e[#]§7 Improved performance, reduced lag on large veins/trees and prevented hangs.\n§r§e[#]§r Cleaner, simpler menus without title colors or extra toggle status labels.\n\n
+##
+## ── SHARED TOOL PROTECTION ──
+dl_vmtc:tool_protected=§cTool Protection: §fYour tool is about to break!
+##
+## ── TREE CAPITATOR ACTIONBAR ──
+##TREE CAPITATOR ACTIONBAR MESSAGES
+dl_vmtc:instruction_treeCap=§fHold §l§6SHIFT §r§fto activate the Tree Capitator
+dl_vmtc:activated_treeCap=§fTree Capitator Status: §l§aActivated
+dl_vmtc:deactivated_treeCap=§fTree Capitator Status: §l§cDeactivated
+dl_vmtc:blocks_and_leaves_cut=§l§bTree Capitator§r §7» §fCut §a%s §flogs and §2%s §fleaves (§e%s§f)
+
+## ── VEIN MINER ACTIONBAR ──
+##VEIN MINER ACTIONBAR MESSAGES
+dl_vmtc:instruction_veinMiner=§fHold §l§6SHIFT §r§fto activate the Vein Miner
+dl_vmtc:activated_veinMiner=§fVein Miner Status: §l§aActivated
+dl_vmtc:deactivated_veinMiner=§fVein Miner Status: §l§cDeactivated
+dl_vmtc:blocks_mined=§l§bVein Miner§r §7» §fMined §a%s §fblocks of §e%s

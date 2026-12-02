@@ -1,0 +1,1 @@
+{"format_version":"1.20.10","minecraft:recipe_shaped":{"description":{"identifier":"senjacraft:waystone_light_gray_wool"},"tags":["crafting_table"],"pattern":["SSS","SWS","SSS"],"key":{"S":{"item":"minecraft:light_gray_wool"},"W":{"item":"senjacraft:warpstone"}},"unlock":[{"item":"senjacraft:warpstone"}],"result":{"item":"senjacraft:waystone_light_gray_wool"}}}

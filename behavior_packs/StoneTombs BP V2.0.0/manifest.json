@@ -1,0 +1,64 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "StoneTombs Addon V2.0.0 §9Behavior Pack",
+    "description": "§3§lMade by SystemTv Twitter@SystemTv_",
+    "uuid": "dfa17766-1ae0-4dc8-910b-a7b6e9524922",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      19,
+      50
+    ]
+  },
+  "metadata": {
+    "product_type": "addon"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a86eb128-d781-4a89-b227-1e520e71479a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "Javascript",
+      "uuid": "2fce16c2-48c0-4911-9dbe-aa5b80e1c99b",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "capabilities": [
+    "script_eval"
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.1.0"
+    },
+    {
+      "uuid": "9fc53a12-7b83-4d48-b161-d05ee0e45974",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

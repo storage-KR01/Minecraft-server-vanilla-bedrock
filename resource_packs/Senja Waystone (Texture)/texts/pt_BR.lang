@@ -1,0 +1,473 @@
+## --------------------------------------------------
+## #region Blocks
+## --------------------------------------------------
+
+tile.senjacraft:waystone_polished_andesite.name=Waystone de Andesito Polido
+tile.senjacraft:waystone_andesite.name=Waystone de Andesito
+tile.senjacraft:waystone_polished_diorite.name=Waystone de Diorito Polido
+tile.senjacraft:waystone_diorite.name=Waystone de Diorito
+tile.senjacraft:waystone_polished_granite.name=Waystone de Granito Polido
+tile.senjacraft:waystone_granite.name=Waystone de Granito
+tile.senjacraft:waystone_dripstone_block.name=Waystone de Bloco de Espeleotema
+tile.senjacraft:waystone_packed_mud.name=Waystone de Lama Endurecida
+tile.senjacraft:waystone_mud_bricks.name=Waystone de Tijolos de Lama
+tile.senjacraft:waystone_stone.name=Waystone de Pedra
+tile.senjacraft:waystone_stone_bricks.name=Waystone de Tijolos de Pedra
+tile.senjacraft:waystone_mossy_stone_bricks.name=Waystone de Tijolos de Pedra com Musgo
+tile.senjacraft:waystone_chiseled_stone_bricks.name=Waystone de Tijolos de Pedra Cinzelado
+tile.senjacraft:waystone_cobblestone.name=Waystone de Pedregulho
+tile.senjacraft:waystone_mossy_cobblestone.name=Waystone de Pedregulho com Musgo
+tile.senjacraft:waystone_smooth_stone.name=Waystone de Pedra Lisa
+
+tile.senjacraft:waystone_tuff.name=Waystone de Tufo
+tile.senjacraft:waystone_polished_tuff.name=Waystone de Tufo Polido
+tile.senjacraft:waystone_tuff_bricks.name=Waystone de Tijolos de Tufo
+tile.senjacraft:waystone_chiseled_tuff.name=Waystone de Tufo Cinzelado
+tile.senjacraft:waystone_chiseled_tuff_bricks.name=Waystone de Tijolos de Tufo Cinzelado
+
+tile.senjacraft:waystone_deepslate.name=Waystone de Ardosiabissal
+tile.senjacraft:waystone_cobbled_deepslate.name=Waystone de Bloco de Ardosiabissal
+tile.senjacraft:waystone_deepslate_tiles.name=Waystone de Ladrilhos de Ardosiabissal
+tile.senjacraft:waystone_deepslate_bricks.name=Waystone de Tijolos de Ardosiabissal
+tile.senjacraft:waystone_polished_deepslate.name=Waystone de Ardosiabissal Polida
+tile.senjacraft:waystone_chiseled_deepslate.name=Waystone de Ardosiabissal Cinzelada
+
+tile.senjacraft:waystone_obsidian.name=Waystone de Obsidiana
+tile.senjacraft:waystone_crying_obsidian.name=Waystone de Obsidiana Chorona
+
+tile.senjacraft:waystone_blackstone.name=Waystone de Pedra-Negra
+tile.senjacraft:waystone_polished_blackstone.name=Waystone de Pedra-Negra Polida
+tile.senjacraft:waystone_polished_blackstone_bricks.name=Waystone de Tijolos de Pedra-Negra Polida
+tile.senjacraft:waystone_chiseled_polished_blackstone.name=Waystone de Pedra-Negra Polida Cinzelada
+
+tile.senjacraft:waystone_basalt.name=Waystone de Basalto
+tile.senjacraft:waystone_polished_basalt.name=Waystone de Basalto Polido
+tile.senjacraft:waystone_smooth_basalt.name=Waystone de Basalto Liso
+
+tile.senjacraft:waystone_soul_sand.name=Waystone de Areia das Almas
+tile.senjacraft:waystone_soul_soil.name=Waystone de Terra das Almas
+tile.senjacraft:waystone_magma.name=Waystone de Magma
+tile.senjacraft:waystone_glowstone.name=Waystone de Pedra Luminosa
+tile.senjacraft:waystone_bone_block_top.name=Waystone de Bloco de Osso
+
+tile.senjacraft:waystone_nether_bricks.name=Waystone de Tijolos do Nether
+tile.senjacraft:waystone_chiseled_nether_bricks.name=Waystone de Tijolos do Nether Cinzelado
+tile.senjacraft:waystone_red_nether_bricks.name=Waystone de Tijolos Vermelhos do Nether
+
+tile.senjacraft:waystone_nether_wart_block.name=Waystone de Bloco de Fungo do Nether
+tile.senjacraft:waystone_warped_wart_block.name=Waystone de Bloco de Fungo Distorcido
+
+tile.senjacraft:waystone_ice.name=Waystone de Gelo
+tile.senjacraft:waystone_packed_ice.name=Waystone de Gelo Compacto
+tile.senjacraft:waystone_blue_ice.name=Waystone de Gelo Azul
+tile.senjacraft:waystone_snow.name=Waystone de Neve
+
+tile.senjacraft:waystone_prismarine.name=Waystone de Prismarinho
+tile.senjacraft:waystone_prismarine_bricks.name=Waystone de Tijolos de Prismarinho
+tile.senjacraft:waystone_dark_prismarine.name=Waystone de Prismarinho Escuro
+tile.senjacraft:waystone_sea_lantern.name=Waystone de Lanterna do Mar
+
+tile.senjacraft:waystone_sand.name=Waystone de Areia
+tile.senjacraft:waystone_cut_sandstone.name=Waystone de Arenito Cortado
+tile.senjacraft:waystone_chiseled_sandstone.name=Waystone de Arenito Cinzelado
+tile.senjacraft:waystone_red_sand.name=Waystone de Areia Vermelha
+tile.senjacraft:waystone_cut_red_sandstone.name=Waystone de Arenito Vermelho Cortado
+tile.senjacraft:waystone_chiseled_red_sandstone.name=Waystone de Arenito Vermelho Cinzelado
+
+tile.senjacraft:waystone_resin_block.name=Waystone de Bloco de Resina
+tile.senjacraft:waystone_resin_bricks.name=Waystone de Tijolos de Resina
+tile.senjacraft:waystone_chiseled_resin_bricks.name=Waystone de Tijolos de Resina Cinzelado
+
+tile.senjacraft:waystone_amethyst_block.name=Waystone de Bloco de Ametista
+tile.senjacraft:waystone_coal_block.name=Waystone de Bloco de Carvão
+tile.senjacraft:waystone_iron_block.name=Waystone de Bloco de Ferro
+tile.senjacraft:waystone_lapis_block.name=Waystone de Bloco de Lápis-Lazúli
+tile.senjacraft:waystone_gold_block.name=Waystone de Bloco de Ouro
+tile.senjacraft:waystone_redstone_block.name=Waystone de Bloco de Redstone
+tile.senjacraft:waystone_emerald_block.name=Waystone de Bloco de Esmeralda
+tile.senjacraft:waystone_diamond_block.name=Waystone de Bloco de Diamante
+tile.senjacraft:waystone_netherite_block.name=Waystone de Bloco de Netherita
+
+tile.senjacraft:waystone_quartz_block_side.name=Waystone de Bloco de Quartzo
+tile.senjacraft:waystone_quartz_bricks.name=Waystone de Tijolos de Quartzo
+tile.senjacraft:waystone_quartz_pillar_side.name=Waystone de Pilar de Quartzo
+tile.senjacraft:waystone_quartz_pillar.name=Waystone de Pilar de Quartzo
+tile.senjacraft:waystone_chiseled_quartz_block_side.name=Waystone de Bloco de Quartzo Cinzelado
+tile.senjacraft:waystone_chiseled_quartz_block_top.name=Waystone de Bloco de Quartzo Cinzelado
+
+tile.senjacraft:waystone_end_stone.name=Waystone de Pedra do Fim
+tile.senjacraft:waystone_end_stone_bricks.name=Waystone de Tijolos de End Stone
+tile.senjacraft:waystone_purpur_block.name=Waystone de Bloco Púrpura
+tile.senjacraft:waystone_purpur_pillar_side.name=Waystone de Pilar Púrpura
+
+tile.senjacraft:waystone_raw_copper_block.name=Waystone de Bloco de Cobre Bruto
+tile.senjacraft:waystone_raw_iron_block.name=Waystone de Bloco de Ferro Bruto
+tile.senjacraft:waystone_raw_gold_block.name=Waystone de Bloco de Ouro Bruto
+
+tile.senjacraft:waystone_copper_block.name=Waystone de Bloco de Cobre
+tile.senjacraft:waystone_cut_copper.name=Waystone de Cobre Cortado
+tile.senjacraft:waystone_chiseled_copper.name=Waystone de Cobre Cinzelado
+tile.senjacraft:waystone_exposed_copper.name=Waystone de Cobre Exposto
+tile.senjacraft:waystone_exposed_cut_copper.name=Waystone de Cobre Cortado e Exposto
+tile.senjacraft:waystone_exposed_chiseled_copper.name=Waystone de Cobre Cinzelado Exposto
+tile.senjacraft:waystone_weathered_copper.name=Waystone de Cobre Desgastado
+tile.senjacraft:waystone_weathered_cut_copper.name=Waystone de Cobre Cortado e Desgastado
+tile.senjacraft:waystone_weathered_chiseled_copper.name=Waystone de Cobre Cinzelado Desgastado
+tile.senjacraft:waystone_oxidized_copper.name=Waystone de Cobre Oxidado
+tile.senjacraft:waystone_oxidized_cut_copper.name=Waystone de Cobre Cortado e Oxidado
+tile.senjacraft:waystone_oxidized_chiseled_copper.name=Waystone de Cobre Cinzelado Oxidado
+
+tile.senjacraft:waystone_barrel_side.name=Waystone de Barril
+tile.senjacraft:waystone_barrel_bottom.name=Waystone de Barril
+tile.senjacraft:waystone_beacon.name=Waystone de Sinalizador
+tile.senjacraft:waystone_bee_nest_side.name=Waystone Ninho de Abelhas
+tile.senjacraft:waystone_beehive_side.name=Waystone Colmeia
+tile.senjacraft:waystone_furnace.name=Waystone de Fornalha
+tile.senjacraft:waystone_smoker.name=Waystone de Defumador
+tile.senjacraft:waystone_blast_furnace_front_off.name=Waystone de Fornalha Potente
+tile.senjacraft:waystone_blast_furnace_top.name=Waystone de Fornalha Potente
+tile.senjacraft:waystone_bookshelf.name=Waystone de Estante de Livros
+tile.senjacraft:waystone_chiseled_bookshelf.name=Waystone de Estante Cinzelada
+tile.senjacraft:waystone_anvil.name=Waystone de Bigorna
+tile.senjacraft:waystone_cauldron_inner.name=Waystone de Caldeirão
+tile.senjacraft:waystone_chest.name=Waystone de Baú
+tile.senjacraft:waystone_ender_chest.name=Waystone de Baú do Ender
+tile.senjacraft:waystone_crafter_north.name=Waystone de Criador
+tile.senjacraft:waystone_crafter_top.name=Waystone de Criador
+tile.senjacraft:waystone_crafting_table.name=Waystone de Mesa de Trabalho
+tile.senjacraft:waystone_item_frame.name=Waystone de Moldura
+tile.senjacraft:waystone_glow_item_frame.name=Waystone de Moldura Brilhante
+tile.senjacraft:waystone_redstone_lamp_on.name=Waystone de Lâmpada de Redstone
+tile.senjacraft:waystone_note_block.name=Waystone de Bloco de Nota
+tile.senjacraft:waystone_lodestone.name=Waystone de Magnetita
+tile.senjacraft:waystone_respawn_anchor.name=Waystone de Âncora de Renascimento
+tile.senjacraft:waystone_target_block.name=Waystone de Bloco de Alvo
+
+tile.senjacraft:waystone_oak_wood.name=Waystone de Madeira de Carvalho
+tile.senjacraft:waystone_oak_log.name=Waystone de Tronco de Carvalho
+tile.senjacraft:waystone_stripped_oak_wood.name=Waystone de Madeira de Carvalho Descascado
+tile.senjacraft:waystone_stripped_oak_log.name=Waystone de Tronco de Carvalho Descascado
+tile.senjacraft:waystone_oak_planks.name=Waystone de Tábuas de Carvalho
+tile.senjacraft:waystone_spruce_wood.name=Waystone de Madeira de Pinheiro
+tile.senjacraft:waystone_spruce_log.name=Waystone de Tronco de Pinheiro
+tile.senjacraft:waystone_stripped_spruce_wood.name=Waystone de Madeira de Pinheiro Descascado
+tile.senjacraft:waystone_stripped_spruce_log.name=Waystone de Tronco de Pinheiro Descascado
+tile.senjacraft:waystone_spruce_planks.name=Waystone de Tábuas de Pinheiro
+tile.senjacraft:waystone_birch_wood.name=Waystone de Madeira de Bétula
+tile.senjacraft:waystone_birch_log.name=Waystone de Tronco de Bétula
+tile.senjacraft:waystone_stripped_birch_wood.name=Waystone de Madeira de Bétula Descascado
+tile.senjacraft:waystone_stripped_birch_log.name=Waystone de Tronco de Bétula Descascado
+tile.senjacraft:waystone_birch_planks.name=Waystone de Tábuas de Bétula
+tile.senjacraft:waystone_jungle_wood.name=Waystone de Madeira de Selva
+tile.senjacraft:waystone_jungle_log.name=Waystone de Tronco de Selva
+tile.senjacraft:waystone_stripped_jungle_wood.name=Waystone de Madeira de Selva Descascado
+tile.senjacraft:waystone_stripped_jungle_log.name=Waystone de Tronco de Selva Descascado
+tile.senjacraft:waystone_jungle_planks.name=Waystone de Tábuas de Selva
+tile.senjacraft:waystone_acacia_wood.name=Waystone de Madeira de Acácia
+tile.senjacraft:waystone_acacia_log.name=Waystone de Tronco de Acácia
+tile.senjacraft:waystone_stripped_acacia_wood.name=Waystone de Madeira de Acácia Descascado
+tile.senjacraft:waystone_stripped_acacia_log.name=Waystone de Tronco de Acácia Descascado
+tile.senjacraft:waystone_acacia_planks.name=Waystone de Tábuas de Acácia
+tile.senjacraft:waystone_dark_oak_wood.name=Waystone de Madeira de Carvalho Escuro
+tile.senjacraft:waystone_dark_oak_log.name=Waystone de Tronco de Carvalho Escuro
+tile.senjacraft:waystone_stripped_dark_oak_wood.name=Waystone de Madeira de Carvalho Escuro Descascado
+tile.senjacraft:waystone_stripped_dark_oak_log.name=Waystone de Tronco de Carvalho Escuro Descascado
+tile.senjacraft:waystone_dark_oak_planks.name=Waystone de Tábuas de Carvalho Escuro
+tile.senjacraft:waystone_mangrove_wood.name=Waystone de Madeira de Mangue
+tile.senjacraft:waystone_mangrove_log.name=Waystone de Tronco de Mangue
+tile.senjacraft:waystone_stripped_mangrove_wood.name=Waystone de Madeira de Mangue Descascado
+tile.senjacraft:waystone_stripped_mangrove_log.name=Waystone de Tronco de Mangue Descascado
+tile.senjacraft:waystone_mangrove_planks.name=Waystone de Tábuas de Mangue
+tile.senjacraft:waystone_pale_oak_wood.name=Waystone de Madeira de Carvalho Pálido
+tile.senjacraft:waystone_pale_oak_log.name=Waystone de Tronco de Carvalho Pálido
+tile.senjacraft:waystone_stripped_pale_oak_wood.name=Waystone de Madeira de Carvalho Pálido Descascado
+tile.senjacraft:waystone_stripped_pale_oak_log.name=Waystone de Tronco de Carvalho Pálido Descascado
+tile.senjacraft:waystone_pale_oak_planks.name=Waystone de Tábuas de Carvalho Pálido
+tile.senjacraft:waystone_cherry_wood.name=Waystone de Madeira de Cerejeira
+tile.senjacraft:waystone_cherry_log.name=Waystone de Tronco de Cerejeira
+tile.senjacraft:waystone_stripped_cherry_wood.name=Waystone de Madeira de Cerejeira Descascado
+tile.senjacraft:waystone_stripped_cherry_log.name=Waystone de Tronco de Cerejeira Descascado
+tile.senjacraft:waystone_cherry_planks.name=Waystone de Tábuas de Cerejeira
+tile.senjacraft:waystone_bamboo_block.name=Waystone de Bloco de Bambu
+tile.senjacraft:waystone_stripped_bamboo_block.name=Waystone de Bloco de Bambu Descascado
+tile.senjacraft:waystone_bamboo_mosaic.name=Waystone de Mosaico de Bambu
+tile.senjacraft:waystone_bamboo_planks.name=Waystone de Tábuas de Bamboo
+tile.senjacraft:waystone_crimson_hyphae.name=Waystone de Hifas Carmesim
+tile.senjacraft:waystone_crimson_stem.name=Waystone de Caule Carmesim
+tile.senjacraft:waystone_stripped_crimson_hyphae.name=Waystone de Hifas Carmesim Descascadas
+tile.senjacraft:waystone_stripped_crimson_stem.name=Waystone de Caule Carmesim Descascadas
+tile.senjacraft:waystone_crimson_planks.name=Waystone de Tábuas Carmesim
+tile.senjacraft:waystone_warped_hyphae.name=Waystone de Hifas Distorcida
+tile.senjacraft:waystone_warped_stem.name=Waystone de Caule Distorcida
+tile.senjacraft:waystone_stripped_warped_hyphae.name=Waystone de Hifas Distorcida Descascadas
+tile.senjacraft:waystone_stripped_warped_stem.name=Waystone de Caule Distorcida Descascadas
+tile.senjacraft:waystone_warped_planks.name=Waystone de Tábuas Distorcida
+tile.senjacraft:waystone_creaking_heart_top.name=Waystone de Coração de Rangente
+
+tile.senjacraft:waystone_sculk_catalyst_side.name=Waystone de Catalizador de Sculk
+tile.senjacraft:waystone_sculk_catalyst_top.name=Waystone de Catalizador de Sculk
+tile.senjacraft:waystone_sculk_shrieker.name=Waystone de Emissor de Sculk
+
+tile.senjacraft:waystone_white_concrete_powder.name=Waystone de Pó de Concreto Branco
+tile.senjacraft:waystone_light_gray_concrete_powder.name=Waystone de Pó de Concreto Cinza Claro
+tile.senjacraft:waystone_gray_concrete_powder.name=Waystone de Pó de Concreto Cinza
+tile.senjacraft:waystone_black_concrete_powder.name=Waystone de Pó de Concreto Preto
+tile.senjacraft:waystone_brown_concrete_powder.name=Waystone de Pó de Concreto Marrom
+tile.senjacraft:waystone_red_concrete_powder.name=Waystone de Pó de Concreto Vermelho
+tile.senjacraft:waystone_orange_concrete_powder.name=Waystone de Pó de Concreto Laranja
+tile.senjacraft:waystone_yellow_concrete_powder.name=Waystone de Pó de Concreto Amarelo
+tile.senjacraft:waystone_lime_concrete_powder.name=Waystone de Pó de Concreto Verde-Limão
+tile.senjacraft:waystone_green_concrete_powder.name=Waystone de Pó de Concreto Verde
+tile.senjacraft:waystone_cyan_concrete_powder.name=Waystone de Pó de Concreto Ciano
+tile.senjacraft:waystone_light_blue_concrete_powder.name=Waystone de Pó de Concreto Azul Claro
+tile.senjacraft:waystone_blue_concrete_powder.name=Waystone de Pó de Concreto Azul
+tile.senjacraft:waystone_purple_concrete_powder.name=Waystone de Pó de Concreto Lilás
+tile.senjacraft:waystone_magenta_concrete_powder.name=Waystone de Pó de Concreto Magenta
+tile.senjacraft:waystone_pink_concrete_powder.name=Waystone de Pó de Concreto Rosa
+
+tile.senjacraft:waystone_white_concrete.name=Waystone de Concreto Branco
+tile.senjacraft:waystone_light_gray_concrete.name=Waystone de Concreto Cinza Claro
+tile.senjacraft:waystone_gray_concrete.name=Waystone de Concreto Cinza
+tile.senjacraft:waystone_black_concrete.name=Waystone de Concreto Preto
+tile.senjacraft:waystone_brown_concrete.name=Waystone de Concreto Marrom
+tile.senjacraft:waystone_red_concrete.name=Waystone de Concreto Vermelho
+tile.senjacraft:waystone_orange_concrete.name=Waystone de Concreto Laranja
+tile.senjacraft:waystone_yellow_concrete.name=Waystone de Concreto Amarelo
+tile.senjacraft:waystone_lime_concrete.name=Waystone de Concreto Verde-Limão
+tile.senjacraft:waystone_green_concrete.name=Waystone de Concreto Verde
+tile.senjacraft:waystone_cyan_concrete.name=Waystone de Concreto Ciano
+tile.senjacraft:waystone_light_blue_concrete.name=Waystone de Concreto Azul Claro
+tile.senjacraft:waystone_blue_concrete.name=Waystone de Concreto Azul
+tile.senjacraft:waystone_purple_concrete.name=Waystone de Concreto Lilás
+tile.senjacraft:waystone_magenta_concrete.name=Waystone de Concreto Magenta
+tile.senjacraft:waystone_pink_concrete.name=Waystone de Concreto Rosa
+
+tile.senjacraft:waystone_terracotta.name=Waystone de Terracota
+tile.senjacraft:waystone_white_terracotta.name=Waystone de Terracota Branca
+tile.senjacraft:waystone_light_gray_terracotta.name=Waystone de Terracota Cinza Clara
+tile.senjacraft:waystone_gray_terracotta.name=Waystone de Terracota Cinza
+tile.senjacraft:waystone_black_terracotta.name=Waystone de Terracota Preta
+tile.senjacraft:waystone_brown_terracotta.name=Waystone de Terracota Marrom
+tile.senjacraft:waystone_red_terracotta.name=Waystone de Terracota Vermelha
+tile.senjacraft:waystone_orange_terracotta.name=Waystone de Terracota Laranja
+tile.senjacraft:waystone_yellow_terracotta.name=Waystone de Terracota Amarela
+tile.senjacraft:waystone_lime_terracotta.name=Waystone de Terracota Verde-Limão
+tile.senjacraft:waystone_green_terracotta.name=Waystone de Terracota Verde
+tile.senjacraft:waystone_cyan_terracotta.name=Waystone de Terracota Ciano
+tile.senjacraft:waystone_light_blue_terracotta.name=Waystone de Terracota Azul Clara
+tile.senjacraft:waystone_blue_terracotta.name=Waystone de Terracota Azul
+tile.senjacraft:waystone_purple_terracotta.name=Waystone de Terracota Lilás
+tile.senjacraft:waystone_magenta_terracotta.name=Waystone de Terracota Magenta
+tile.senjacraft:waystone_pink_terracotta.name=Waystone de Terracota Rosa
+
+tile.senjacraft:waystone_white_wool.name=Waystone de Lã Branca
+tile.senjacraft:waystone_light_gray_wool.name=Waystone de Lã Cinza Clara
+tile.senjacraft:waystone_gray_wool.name=Waystone de Lã Cinza
+tile.senjacraft:waystone_black_wool.name=Waystone de Lã Preta
+tile.senjacraft:waystone_brown_wool.name=Waystone de Lã Marrom
+tile.senjacraft:waystone_red_wool.name=Waystone de Lã Vermelha
+tile.senjacraft:waystone_orange_wool.name=Waystone de Lã Laranja
+tile.senjacraft:waystone_yellow_wool.name=Waystone de Lã Amarela
+tile.senjacraft:waystone_lime_wool.name=Waystone de Lã Verde-Limão
+tile.senjacraft:waystone_green_wool.name=Waystone de Lã Verde
+tile.senjacraft:waystone_cyan_wool.name=Waystone de Lã Ciano
+tile.senjacraft:waystone_light_blue_wool.name=Waystone de Lã Azul Clara
+tile.senjacraft:waystone_blue_wool.name=Waystone de Lã Azul
+tile.senjacraft:waystone_purple_wool.name=Waystone de Lã Lilás
+tile.senjacraft:waystone_magenta_wool.name=Waystone de Lã Magenta
+tile.senjacraft:waystone_pink_wool.name=Waystone de Lã Rosa
+
+tile.senjacraft:waystone_glass.name=Waystone de Vidro
+tile.senjacraft:waystone_white_glass.name=Waystone de Vidro Branco
+tile.senjacraft:waystone_light_gray_glass.name=Waystone de Vidro Cinza Claro
+tile.senjacraft:waystone_gray_glass.name=Waystone de Vidro Cinza
+tile.senjacraft:waystone_black_glass.name=Waystone de Vidro Preto
+tile.senjacraft:waystone_brown_glass.name=Waystone de Vidro Marrom
+tile.senjacraft:waystone_red_glass.name=Waystone de Vidro Vermelho
+tile.senjacraft:waystone_orange_glass.name=Waystone de Vidro Laranja
+tile.senjacraft:waystone_yellow_glass.name=Waystone de Vidro Amarelo
+tile.senjacraft:waystone_lime_glass.name=Waystone de Vidro Verde-Limão
+tile.senjacraft:waystone_green_glass.name=Waystone de Vidro Verde
+tile.senjacraft:waystone_cyan_glass.name=Waystone de Vidro Ciano
+tile.senjacraft:waystone_light_blue_glass.name=Waystone de Vidro Azul Claro
+tile.senjacraft:waystone_blue_glass.name=Waystone de Vidro Azul
+tile.senjacraft:waystone_purple_glass.name=Waystone de Vidro Lilás
+tile.senjacraft:waystone_magenta_glass.name=Waystone de Vidro Magenta
+tile.senjacraft:waystone_pink_glass.name=Waystone de Vidro Rosa
+
+tile.senjacraft:warpstone_pedestal.name=Pedestal de Warpstone
+
+tile.senjacraft:teleporter_pad.name=Plataforma de Teleporte
+tile.senjacraft:teleporter_pad_empty.name=Plataforma de Teleporte Vazia
+
+### Loaders
+tile.senjacraft:basalt_waystone_loader.name=§c
+tile.senjacraft:cimson_waystone_loader.name=§c
+tile.senjacraft:nether_waystone_loader.name=§c
+tile.senjacraft:house_teleporter_pad_loader.name=§c
+## #endregion
+
+## --------------------------------
+## #region Commands
+## --------------------------------
+
+commands.senja_waystone.admin_panel=Abre o Painel de Administrador das Waystones
+## #endregion
+
+## --------------------------------------------------
+## #region Items
+## --------------------------------------------------
+
+item.senjacraft:senja_waystone=§kSenja Waystone
+
+item.senjacraft:warpstone=Warpstone
+item.senjacraft:golden_feather=Pena Dourada
+item.senjacraft:return_scroll=Pergaminho da Volta
+item.senjacraft:bound_scroll=Pergaminho Vinculado
+item.senjacraft:teleport_shard=Fragmento de Teleporte
+item.senjacraft:teleport_shard_broken=Fragmento de Teleporte Quebrado
+## #endregion
+
+## --------------------------------------------------
+## #region Item Catalog
+## --------------------------------------------------
+
+item_catalog.senjacraft:itemGroup.name.waystone_item=Itens da Waystone
+item_catalog.senjacraft:itemGroup.name.waystones=Waystones
+## #endregion
+
+## --------------------------------------------------
+## #region Sounds
+## --------------------------------------------------
+
+### Items
+subtitles.item.senja_waystone:golden_feather.use=Pena Dourada Usada
+subtitles.item.senja_waystone:return_scroll.use=Pergaminho da Volta Usado
+
+### Blocks
+subtitles.block.senja_waystone:waystone.create=Waystone Registrada
+subtitles.block.senja_waystone:waystone.break=Waystone Desativada
+subtitles.block.senja_waystone:waystone.claim=Waystone Reivindicada
+subtitles.block.senja_waystone:waystone.teleport=Teleporte de Waystone
+subtitles.block.senja_waystone:waystone.paint=Waystone Pintada
+subtitles.block.senja_waystone:teleporter_pad.shard_break=Fragmento Quebra
+subtitles.block.senja_waystone:teleporter_pad.teleporting=Plataforma Teleportando
+## #endregion
+
+## --------------------------------------------------
+## #region Ui
+## --------------------------------------------------
+
+ui.senja_waystone:waystone.create.title=Criar Waystone
+ui.senja_waystone:waystone.create.textfield=Nome da Waystone:
+ui.senja_waystone:waystone.create.textfieldHold=Nome da Waystone
+ui.senja_waystone:waystone.create.toggle=Público
+ui.senja_waystone:waystone.create.button=Salvar
+
+ui.senja_waystone:waystone.settings_menu.title=Player Config
+ui.senja_waystone:waystone.settings_menu.body=Configure algumas opções sobre suas Waystones.\n\n
+ui.senja_waystone:waystone.settings_menu.button.edit=Editar
+
+ui.senja_waystone:waystone.edit.title=Editar Waystone
+
+ui.senja_waystone:waystone.settings.toggle.organize=A-z / Z-a
+ui.senja_waystone:waystone.settings.toggle.public_first=Primeiro Waystones Públicas
+ui.senja_waystone:waystone.settings.dropdown.organizeDimension=Ordem das Dimensões:
+ui.senja_waystone:waystone.settings.dropdown.organize_dimension.current=Atual
+ui.senja_waystone:waystone.settings.dropdown.organize_dimension.overworld-nether-the_end=§aOverworld§r>§4Nether§r>§5End
+ui.senja_waystone:waystone.settings.dropdown.organize_dimension.overworld-the_end-nether=§aOverworld§r>§5End§r>§4Nether
+ui.senja_waystone:waystone.settings.dropdown.organize_dimension.nether-overworld-the_end=§4Nether§r>§aOverworld§r>§5End
+ui.senja_waystone:waystone.settings.dropdown.organize_dimension.nether-the_end-overworld=§4Nether§r>§5End§r>§aOverworld
+ui.senja_waystone:waystone.settings.dropdown.organize_dimension.the_end-overworld-nether=§5End§r>§aOverworld§r>§4Nether
+ui.senja_waystone:waystone.settings.dropdown.organize_dimension.the_end-nether-overworld=§5End§r>§4Nether§r>§aOverworld
+ui.senja_waystone:waystone.settings.dropdown.show_dimension=Mostrar Dimensão:
+ui.senja_waystone:waystone.settings.dropdown.show_dimension.all=Todas
+ui.senja_waystone:waystone.settings.dropdown.show_dimension.overworld=§aOverworld
+ui.senja_waystone:waystone.settings.dropdown.show_dimension.nether=§4Nether
+ui.senja_waystone:waystone.settings.dropdown.show_dimension.the_end=§5The End
+
+ui.senja_waystone:waystone.remove_waystone.title=Remover Waystone
+ui.senja_waystone:waystone.remove_waystone.body=Selecione uma Waystone para remover.\n§7Isso só removerá a informação da lista global, o bloco de Waystone permanecerá no mundo.\n\n
+ui.senja_waystone:waystone.remove_waystone.confirm.body=Você quer deletar - %1
+
+ui.senja_waystone:waystone.info.title=Waystone Info
+ui.senja_waystone:waystone.info.xp_discount=Desconto atual de Xp %1%
+ui.senja_waystone:waystone.info.exit_direction=Direção de Saida: 
+ui.senja_waystone:waystone.info.exit_direction.auto=Auto
+ui.senja_waystone:waystone.info.exit_direction.north=Norte
+ui.senja_waystone:waystone.info.exit_direction.east=Lest
+ui.senja_waystone:waystone.info.exit_direction.south=Sul
+ui.senja_waystone:waystone.info.exit_direction.west=Oeste
+ui.senja_waystone:waystone.info.lock.0=Destrancada
+ui.senja_waystone:waystone.info.lock.1=Trancada
+
+ui.senja_waystone:waystone.transform.title=Transformar Waystone
+ui.senja_waystone:waystone.transform.body=Você quer transformar sua Waystone em uma Warpstone?
+
+ui.senja_waystone:waystone.list.title.0=Waystones Privadas%1
+ui.senja_waystone:waystone.list.title.1=Waystones Públicas%1
+ui.senja_waystone:waystone.list.body=Escolha um para teleportar:
+ui.senja_waystone:waystone.list.0=Privado
+ui.senja_waystone:waystone.list.1=Público
+ui.senja_waystone:waystone.list.other_dimension=Outra Dimensão
+
+ui.senja_waystone:favorite.title=Waystones Favoritas
+ui.senja_waystone:favorite.body=Selecione o tipo de Waystone que deseja adicionar aos favoritos.\n\n
+ui.senja_waystone:favorite.list.body=Selecione as waystones que ficarão no topo da lista.\n\n
+
+ui.senja_waystone:admin.settings.title=Administrador
+ui.senja_waystone:admin.settings.xp_max=Custo máximo de Xp
+ui.senja_waystone:admin.settings.xp_by_distance=Aumenta +1 Xp pela distancia
+ui.senja_waystone:admin.settings.xp_between_dimension=Custo entre dimensões
+ui.senja_waystone:admin.settings.tp_by_block=Teleportar usando a waystone.
+ui.senja_waystone:admin.settings.tp_between_dimension=Teleportar entre dimensões.
+ui.senja_waystone:admin.settings.tp_cooldown=Cooldown da Waystone
+ui.senja_waystone:admin.settings.item_cooldown=Cooldown da Warpstone
+ui.senja_waystone:admin.settings.disable_discount=Desabilitar Melhorias de Desconto.
+
+ui.senja_waystone:waystone.no=Não
+ui.senja_waystone:waystone.yes=Sim
+## #endregion
+
+## --------------------------------------------------
+## #region Warning
+## --------------------------------------------------
+
+### Blocks
+block.warn.senja_waystone:waystone.fail_create_waystone=§cNome Inválido!
+block.warn.senja_waystone:waystone.create_waystone=Waystone "%1§r" Criada!
+block.warn.senja_waystone:waystone.not_owner=§cVocê não é o dono dessa Waystone!
+block.warn.senja_waystone:waystone.claimed_waystone=Waystone "%1§r" adquirida!
+block.warn.senja_waystone:waystone.corrupted=§cWaystone corrompida!
+block.warn.senja_waystone:waystone.cancel_settings=§cAlterações desfeitas!
+block.warn.senja_waystone:waystone.save_settings=§aAlterações salvas!
+block.warn.senja_waystone:waystone.fail_find_waystones=§cNão foi possivel encontrar nenhuma Waystone!
+block.warn.senja_waystone:waystone.insufficient_xp=§cVocê não tem XP suficiente!
+block.warn.senja_waystone:waystone.tp_current_waystone=Você já está nessa Waystone!
+block.warn.senja_waystone:waystone.dont_deleted_waystones=§cNenhuma Waystone deletada!
+block.warn.senja_waystone:waystone.deleted_waystones=Waystone %1 deletada!
+block.warn.senja_waystone:waystone.admin.save_settings=<§aWaystones Simples§r> Jogador §e%1§r mudou as configurações do addon.
+
+block.warn.senja_waystone:waystone.teleport_cooldown=Waystone em Cooldown: %1
+block.warn.senja_waystone:waystone.disabled=§cO teleporte usando Waystones foi desativado por um Administrador.
+block.warn.senja_waystone:waystone.locked=§cVocê não pode quebrar uma Waystone Travada.
+
+block.warn.senja_waystone:teleporter.not_owner=§cVocê não é o dono dessa Plataforma de Teleporte!
+block.warn.senja_waystone:teleporter.place_shard.same=§cEsse Fragmento de Teleporte pertence a essa Plataforma, não pode colocar aqui.
+block.warn.senja_waystone:teleporter.place_shard.target_no_longer_exist=A localização registrada no Fragmente de Teleporter não existe mais.
+
+block.warn.senja_waystone:upgrades.xp_cost.removed=§cDescontos de teleporte removidos.
+block.warn.senja_waystone:upgrades.xp_cost.success=Teleportes usando essa waystone custam %1% menos Xp.
+
+### Items
+item.warn.senja_waystone:teleport_item.invalid_teleport_item=§cItem de teleporte inválido!
+item.warn.senja_waystone:teleport_item.cooldown=Warpstone em Cooldown: %1
+
+item.warn.senja_waystone:bound_scroll.registered=Pergaminho vinculado à waystone: %1
+item.warn.senja_waystone:bound_scroll.corrupted=§cPergaminho Corrompido!
+item.warn.senja_waystone:bound_scroll.invalid_waystone=§cA Waystone vinculada não é mais válida.
+## #endregion
+
+
+
+pack.description=Teleport across your world with Senja Waystones. Craft, place, and travel between dimensions.

@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:item": {
+    "description": {
+      "identifier": "new:config_key"
+    },
+    "components": {
+      "minecraft:max_stack_size": 64,
+      "minecraft:cooldown": {
+        "category": "key",
+        "duration": 1
+      },
+      "minecraft:glint": true,
+      "minecraft:icon": {
+        "texture": "config"
+      },
+      "minecraft:display_name": {
+        "value": "stonetombs.item.config_key"
+      }
+    },
+    "events": {}
+  }
+}

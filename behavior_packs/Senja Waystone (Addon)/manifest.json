@@ -1,0 +1,65 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Senja Waystone v1.0.0 (Addon)",
+    "description": "pack.description",
+    "uuid": "2c0335af-4d7c-4117-9e29-2c7e30adb649",
+    "min_engine_version": [
+      1,
+      26,
+      10
+    ],
+    "version": [
+      1,
+      0,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "90886c06-284b-4431-81ad-7b45c0af8051",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/senja_waystone/main.js",
+      "uuid": "886af98e-1c69-4674-a948-1f3d10f17d9a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "SenjaCraft"
+    ],
+    "url": "https://www.curseforge.com/minecraft-bedrock/addons/senja-waystone"
+  },
+  "dependencies": [
+    {
+      "uuid": "6343f697-d118-4196-91ea-14eb2fa54e8a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.6.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}
