@@ -1,0 +1,12 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+requires-python = ">=3.11"
+name = "endstone-allowlist-manager"
+version = "1.0.0"
+description = "Secure in-game allowlist management for Endstone"
+
+[project.entry-points."endstone"]
+allowlist-manager = "endstone_allowlist_manager:AllowlistManager"
