@@ -22,5 +22,21 @@
             0,
             1
         ]
+    },
+    {
+        "pack_id": "ce5ee592-39ea-47af-8795-669cd75f0d4e",
+        "version": [
+            1,
+            4,
+            1
+        ]
+    },
+    {
+        "pack_id": "ecf903cd-421d-4fa6-b613-a83cc4ff36bb",
+        "version": [
+            1,
+            0,
+            2
+        ]
     }
 ]
