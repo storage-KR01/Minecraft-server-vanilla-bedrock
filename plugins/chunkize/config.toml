@@ -1,18 +1,18 @@
-
 [generation]
-# Speed mode: light, medium or intense. Easiest to change in game with /chunkize config.
 mode = "medium"
-minActiveAreas = 1
 edgeMargin = 1
 cellTimeoutSeconds = 60
-maxRadius = 50000
+maxRadius = 5000
+maxAttempts = 3
+stampsPerCheck = 8
 
 [crabsmp]
-# Never load, generate or touch anything within crabsmpRadius blocks of x=0 z=0.
 enabled = false
 crabsmpRadius = 400
 
 [progress]
-autoResume = true
+autoResume = false
 logIntervalSeconds = 30
-saveIntervalSeconds = 30
+
+[verification]
+backupLock = "/var/lib/mc-bedrock-backup/backup.lock"

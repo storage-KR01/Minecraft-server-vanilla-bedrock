@@ -20,8 +20,9 @@ premium_cache/
 *.tmp
 *.pid
 
-# LevelDB lock
+# LevelDB lock and generated coverage report
 worlds/**/db/LOCK
+/plugins/chunkize/coverage.json
 
 # Local backups
 backups/
