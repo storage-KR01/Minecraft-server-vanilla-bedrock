@@ -1,1 +1,38 @@
-import{apiWaystoneSpace as a0_0x3f70c7}from'../lib/waystone/space';import{ModalFormData as a0_0x399ac1}from'@minecraft/server-ui';import{waystoneInfo as a0_0x41039f}from'../lib/waystone/info';import{apiWarn as a0_0xbdd030}from'../../0-lib/player/warn';import{colorDimension as a0_0x46fdff}from'./listUI';export function waystoneUICreate(_0x74c33f,_0xcb1608){new a0_0x399ac1()['title']('ui.senja_waystone:waystone.create.title')['textField']('ui.senja_waystone:waystone.create.textField','ui.senja_waystone:waystone.create.textFieldHold')['toggle']('ui.senja_waystone:waystone.create.toggle')['submitButton']('ui.senja_waystone:waystone.create.button')['show'](_0x74c33f)['then'](_0x1e01f5=>{if(_0x1e01f5['canceled']||null==_0x1e01f5['formValues'])return;const [_0x1e1c22,_0x3adebf]=_0x1e01f5['formValues'];if('string'!=typeof _0x1e1c22||'boolean'!=typeof _0x3adebf)return a0_0xbdd030['notify'](_0x74c33f,'block.warn.senja_waystone:waystone.fail_create_waystone',{'type':'actionbar','sound':'warn.senjacraft:break'});if(!_0x1e1c22||_0x1e1c22['replaceAll'](/§./g,'')['replaceAll']('§','')['length']<0x1)return a0_0xbdd030['notify'](_0x74c33f,'block.warn.senja_waystone:waystone.fail_create_waystone',{'type':'actionbar','sound':'warn.senjacraft:break'});const _0x3c4933=a0_0x41039f['saveWaystone'](_0x74c33f,{'name':_0x1e1c22,'access':_0x3adebf,'pos':_0xcb1608['location']});a0_0x3f70c7['setOn'](_0x74c33f,_0xcb1608),a0_0xbdd030['notify'](_0x74c33f,{'translate':'block.warn.senja_waystone:waystone.create_waystone','with':[''['concat'](a0_0x46fdff[_0x74c33f['dimension']['id']]??'')['concat'](_0x3c4933)]}),_0x74c33f['dimension']['playSound']('block.senja_waystone:waystone.create',_0xcb1608['center']());});}
+import { ModalFormData } from "@minecraft/server-ui";
+import { apiWarn } from "../../0-lib/player/warn";
+import { waystoneInfo } from "../lib/waystone/info";
+import { apiWaystoneSpace, hasWaystoneTop } from "../lib/waystone/space";
+import { colorDimension } from "./listUI";
+
+export function waystoneUICreate(player, block) {
+  const { dimension, typeId } = block;
+  return new ModalFormData()
+    .title("ui.senja_waystone:waystone.create.title")
+    .textField("ui.senja_waystone:waystone.create.textField", "ui.senja_waystone:waystone.create.textFieldHold")
+    .toggle("ui.senja_waystone:waystone.create.toggle")
+    .submitButton("ui.senja_waystone:waystone.create.button")
+    .show(player)
+    .then(({ canceled, formValues }) => {
+      if (canceled || !formValues || !player.isValid) return;
+      const [name, access] = formValues;
+      if (typeof name !== "string" || typeof access !== "boolean" || !name.replace(/§.|§/g, "")) {
+        apiWarn.notify(player, "block.warn.senja_waystone:waystone.fail_create_waystone", {
+          type: "actionbar",
+          sound: "warn.senjacraft:break"
+        });
+        return;
+      }
+
+      if (player.dimension.id !== dimension.id || !block.isValid || block.typeId !== typeId ||
+          block.permutation.getState("senjacraft:waystone") !== 1 ||
+          block.permutation.getState("senjacraft:waystone_on") || !hasWaystoneTop(block)) return;
+
+      const savedName = waystoneInfo.saveWaystone(player, { name, access, pos: block.location });
+      apiWaystoneSpace.setOn(player, block);
+      apiWarn.notify(player, {
+        translate: "block.warn.senja_waystone:waystone.create_waystone",
+        with: [`${colorDimension[dimension.id] ?? ""}${savedName}`]
+      });
+      dimension.playSound("block.senja_waystone:waystone.create", block.center());
+    });
+}

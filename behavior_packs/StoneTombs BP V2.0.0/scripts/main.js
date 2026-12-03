@@ -14,12 +14,14 @@ import {
   hasStorableItems,
   hasXpToStore,
   initializeWorldDefaults,
+  notifyUpcomingExpirations,
   openPlayerSettings,
   openRecoveryMenu,
   processPendingDeath,
   processXpOnlyDeath,
   playerKey,
   recoverGraveFromHit,
+  removeExpiredGrave,
   teleportUsingKey,
   toggleTrackingForKey,
   updateTrackingAndPreview
@@ -129,5 +131,6 @@ world.afterEvents.entityHitEntity.subscribe(event => {
 // Tracking / nearby grave preview. Kept at 10 ticks for responsiveness without a per-tick scan.
 system.runInterval(updateTrackingAndPreview, 10);
 
-// Expiration only checks loaded grave entities; unloaded chunks are not force-loaded.
-system.runInterval(cleanupExpiredLoadedGraves, 200);
+world.afterEvents.entityLoad.subscribe(({ entity }) => removeExpiredGrave(entity));
+system.runInterval(cleanupExpiredLoadedGraves, 20);
+system.runInterval(notifyUpcomingExpirations, 100);

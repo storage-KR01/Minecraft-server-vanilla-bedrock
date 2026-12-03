@@ -40,6 +40,9 @@ const REMOVED_GRAVES_PROPERTY = "stonetombs_removed_v2";
 const PLAYER_MODEL_SCORE = "modelTombs";
 const PLAYER_COLOR_SCORE = "colorNameStatus";
 const PENDING_DEATH_PROCESSING = new Set();
+const GRAVE_LIFETIME_MS = 15 * 60 * 1000;
+const EXPIRATION_WARNING_MS = 5 * 60 * 1000;
+const LAST_EXPIRATION_WARNING = "stonetombs_last_expiration_warning";
 
 const DEFAULT_WORLD_PROPERTIES = {
   key_status: 0,
@@ -59,8 +62,6 @@ const DEFAULT_WORLD_PROPERTIES = {
   st_grave_preview: true,
   st_access_mode: 0,
   st_public_after_minutes: 5,
-  st_expiration_minutes: 10,
-  st_expiration_action: 2,
   st_max_graves: 0,
   stonetombs_removed_v2: "[]"
 };
@@ -110,8 +111,6 @@ export function initializeWorldDefaults() {
   world.setDynamicProperty("show_cords_chat", true);
   world.setDynamicProperty("st_access_mode", 0);
   world.setDynamicProperty("st_teleport_keys", false);
-  world.setDynamicProperty("st_expiration_minutes", 10);
-  world.setDynamicProperty("st_expiration_action", 2);
   world.setDynamicProperty("empty_inv", false);
   // Preserve the V1.8 access choice when an existing world is upgraded.
   if (world.getDynamicProperty("st_access_mode") === undefined && world.getDynamicProperty("owner_restriction") === false) {
@@ -137,13 +136,6 @@ export function initializeWorldDefaults() {
   if (Number(world.getDynamicProperty("st_access_mode")) === 1) {
     world.setDynamicProperty("st_access_mode", 0);
     world.setDynamicProperty("owner_restriction", true);
-  }
-
-  // The temporary 30-second Grave Expire testing option was removed.
-  // Existing worlds that still have 0.5 minutes saved are migrated to
-  // the shortest production expiration time: 15 minutes.
-  if (Number(world.getDynamicProperty("st_expiration_minutes")) === 0.5) {
-    world.setDynamicProperty("st_expiration_minutes", 15);
   }
 }
 
@@ -181,11 +173,16 @@ function markGraveRemoved(graveId) {
   try { world.setDynamicProperty(REMOVED_GRAVES_PROPERTY, JSON.stringify(ids.slice(-200))); } catch {}
 }
 
+function graveExpiresAt(created) {
+  return Number.isFinite(created) && created > 0 ? created + GRAVE_LIFETIME_MS : Infinity;
+}
+
 export function getPlayerGraves(player) {
   const data = safeJsonParse(player.getDynamicProperty(PLAYER_GRAVES_PROPERTY), []);
   if (!Array.isArray(data)) return [];
   const removed = new Set(getRemovedGraveIds());
-  return removed.size ? data.filter(record => !removed.has(record?.id)) : data;
+  const now = Date.now();
+  return data.filter(record => record && !removed.has(record.id) && graveExpiresAt(Number(record.t)) > now);
 }
 
 function savePlayerGraves(player, records) {
@@ -693,7 +690,7 @@ export function processPendingDeath(player) {
         }
       }
 
-      if (!pending.xpOnly) playerKey(player, pending);
+      if (!pending.xpOnly && graveExpiresAt(Number(pending.t)) > Date.now()) playerKey(player, pending);
       player.setDynamicProperty(PLAYER_PENDING_PROPERTY, "");
       player.removeTag("dead");
     } finally {
@@ -833,10 +830,7 @@ export function canOpenGrave(player, grave, itemStack) {
   const owner = String(grave.getDynamicProperty("st_owner") || "");
   if (!owner || owner !== player.id) return false;
 
-  const created = Number(grave.getDynamicProperty("st_created")) || 0;
-  if (created && Date.now() - created >= 10 * 60000) return false;
-
-  return true;
+  return graveExpiresAt(Number(grave.getDynamicProperty("st_created"))) > Date.now();
 }
 
 function graveInventory(grave) {
@@ -1249,6 +1243,7 @@ function finishGraveRecovery(grave, player) {
 }
 
 export function restoreGrave(grave, player, mode, equipmentOnly = false) {
+  if (!canOpenGrave(player, grave)) return { restored: 0, finished: false, remaining: 0 };
   const layout = Number(grave.getDynamicProperty("st_layout")) || 0;
   let restored = 0;
   if (layout < GRAVE_LAYOUT_VERSION) {
@@ -1425,58 +1420,31 @@ function notifyNewlyPublicGraves(player) {
   if (changed) savePlayerGraves(player, records);
 }
 
-function notifyUpcomingExpiration(player) {
-  const expirationMinutes = Math.max(0, numberProp("st_expiration_minutes", 0));
-  const action = Math.max(0, Math.min(2, numberProp("st_expiration_action", 0)));
-
-  // Never / Keep Grave means there is no actual expiration to warn about.
-  if (expirationMinutes <= 0 || action === 0) return;
-
-  const records = getPlayerGraves(player);
-  if (!records.length) return;
-
+export function notifyUpcomingExpirations() {
   const now = Date.now();
-  const expirationMs = expirationMinutes * 60000;
-  // Warn the online owner once, approximately 5 minutes before expiration.
-  const warningLeadMs = 5 * 60000;
-  let changed = false;
+  for (const player of world.getPlayers()) {
+    const lastWarning = Number(player.getDynamicProperty(LAST_EXPIRATION_WARNING)) || 0;
+    if (now - lastWarning < EXPIRATION_WARNING_MS) continue;
 
-  for (const record of records) {
-    if (!record?.id) continue;
+    const record = getPlayerGraves(player).find(record =>
+      graveExpiresAt(Number(record.t)) - now <= EXPIRATION_WARNING_MS
+    );
+    if (!record) continue;
 
-    const created = Number(record.t) || 0;
-    if (!created) continue;
-
-    const expiresAt = created + expirationMs;
-    const remaining = expiresAt - now;
-
-    // Notify once while the owner is online during the final 5 minutes.
-    // If the expiration setting later changes, the new timer can warn again.
-    if (remaining <= 0 || remaining > warningLeadMs) continue;
-    if (Number(record.expirationWarnedFor) === expirationMinutes) continue;
-
-    record.expirationWarnedFor = expirationMinutes;
-    changed = true;
-
+    player.setDynamicProperty(LAST_EXPIRATION_WARNING, now);
     player.sendMessage({
       rawtext: [
         { translate: "stonetombs.message.grave_expiration_warning" },
-        { text: ` §e#${record.n || 0} §7| §f${record.x} ${record.y} ${record.z} §7| ` },
+        { text: ` §7#${record.n || 0} | ${record.x} ${record.y} ${record.z} | ` },
         { translate: dimensionTranslationKey(record.d) }
       ]
     });
-
-    try { player.runCommand("playsound random.orb @s ~~~ 0.9 0.9"); } catch {}
   }
-
-  if (changed) savePlayerGraves(player, records);
 }
 
 export function updateTrackingAndPreview() {
   for (const player of world.getPlayers()) {
-    // Time-based grave notifications are checked before tracking/preview can early-return.
     notifyNewlyPublicGraves(player);
-    notifyUpcomingExpiration(player);
     const trackingId = String(player.getDynamicProperty(PLAYER_TRACKING_PROPERTY) || "");
     if (trackingId) {
       const record = findGraveRecord(player, trackingId);
@@ -1509,7 +1477,7 @@ export function updateTrackingAndPreview() {
         location: player.location,
         maxDistance: 4
       });
-      const owned = nearby.find(grave => isGraveOwner(grave, player));
+      const owned = nearby.find(grave => canOpenGrave(player, grave));
       if (!owned) continue;
       const count = countGraveItems(owned);
       const xp = Number(owned.getDynamicProperty("st_xp")) || 0;
@@ -1981,9 +1949,7 @@ function configRecovery(player) {
 
 function configAccess(player) {
   if (!canConfigure(player)) return;
-  const expirationValues = [0, 10, 15, 30, 60, 360, 720, 1440, 4320, 10080];
   const maxValues = [0, 3, 5, 10, 20];
-  const expIndex = Math.max(0, expirationValues.indexOf(numberProp("st_expiration_minutes", 0)));
   const maxIndex = Math.max(0, maxValues.indexOf(numberProp("st_max_graves", 0)));
   const accessValues = [0, 2, 3]; // Owner Only, Owner Then Public, Everyone
   const currentAccess = Math.floor(numberProp("st_access_mode", 0));
@@ -2013,31 +1979,6 @@ function configAccess(player) {
       { defaultValueIndex: Math.max(0, [0.5, 1, 5, 15, 30, 60].indexOf(numberProp("st_public_after_minutes", 5))) }
     )
     .dropdown(
-      translate("stonetombs.ui.settings.expiration"),
-      [
-        translate("stonetombs.expiration.never"),
-        "10 Minutes",
-        translate("stonetombs.expiration.15m"),
-        translate("stonetombs.expiration.30m"),
-        translate("stonetombs.expiration.1h"),
-        translate("stonetombs.expiration.6h"),
-        translate("stonetombs.expiration.12h"),
-        translate("stonetombs.expiration.24h"),
-        translate("stonetombs.expiration.3d"),
-        translate("stonetombs.expiration.7d")
-      ],
-      { defaultValueIndex: expIndex }
-    )
-    .dropdown(
-      translate("stonetombs.ui.settings.expiration_action"),
-      [
-        translate("stonetombs.expiration.keep"),
-        translate("stonetombs.expiration.drop"),
-        translate("stonetombs.expiration.delete")
-      ],
-      { defaultValueIndex: numberProp("st_expiration_action", 0) }
-    )
-    .dropdown(
       translate("stonetombs.ui.settings.max_graves"),
       [
         translate("stonetombs.max.unlimited"), "3", "5", "10", "20"
@@ -2052,80 +1993,32 @@ function configAccess(player) {
     world.setDynamicProperty("st_access_mode", access);
     world.setDynamicProperty("owner_restriction", access !== 3);
     world.setDynamicProperty("st_public_after_minutes", publicMinutes);
-    world.setDynamicProperty("st_expiration_minutes", expirationValues[Number(response.formValues[2]) || 0]);
-    world.setDynamicProperty("st_expiration_action", Number(response.formValues[3]) || 0);
-    world.setDynamicProperty("st_max_graves", maxValues[Number(response.formValues[4]) || 0]);
+    world.setDynamicProperty("st_max_graves", maxValues[Number(response.formValues[2]) || 0]);
     player.sendMessage(translate("stonetombs.message.config_saved"));
   }).catch(() => {});
 }
 
+export function removeExpiredGrave(grave, now = Date.now()) {
+  if (grave.typeId !== GRAVE_TYPE || !grave.isValid) return;
+  const created = Number(grave.getDynamicProperty("st_created"));
+  const expiresAt = graveExpiresAt(created);
+  if (expiresAt === Infinity) {
+    // Legacy graves without a saved timestamp start aging when first seen.
+    grave.setDynamicProperty("st_created", now);
+    return;
+  }
+  if (now < expiresAt) return;
+
+  graveInventory(grave)?.clearAll();
+  // Despawn directly so the grave cannot emit death loot.
+  grave.remove();
+}
+
 export function cleanupExpiredLoadedGraves() {
-  const expirationMinutes = Math.max(0, numberProp("st_expiration_minutes", 0));
-  if (expirationMinutes <= 0) return;
-  const action = Math.max(0, Math.min(2, numberProp("st_expiration_action", 0)));
-  if (action === 0) return;
-  const cutoff = Date.now() - expirationMinutes * 60000;
-
-  for (const dimensionId of DIMENSION_IDS) {
-    let graves = [];
-    try {
-      graves = world.getDimension(dimensionId).getEntities({ type: GRAVE_TYPE });
-    } catch {
-      continue;
-    }
-
-    for (const grave of graves) {
-      const created = Number(grave.getDynamicProperty("st_created")) || 0;
-      if (!created || created > cutoff) continue;
-
-      const graveId = String(grave.getDynamicProperty("st_id") || "");
-      const ownerId = String(grave.getDynamicProperty("st_owner") || "");
-      const record = graveRecordFromEntity(grave);
-      const inv = graveInventory(grave);
-
-      if (action === 1 && inv) {
-        // Remove the grave but leave all stored items at its location.
-        for (let i = 0; i < inv.size; i++) {
-          const item = inv.getItem(i);
-          if (!item) continue;
-          try {
-            grave.dimension.spawnItem(item, grave.location);
-            inv.setItem(i);
-          } catch {}
-        }
-      } else if (action === 2 && inv) {
-        // Remove the grave and permanently remove every stored item.
-        for (let i = 0; i < inv.size; i++) inv.setItem(i);
-      }
-
-      if (graveId) markGraveRemoved(graveId);
-
-      // The expiration alert is intentionally online-only. Offline owners do not
-      // receive a delayed notification when they return.
-      for (const player of world.getPlayers()) {
-        if (player.id !== ownerId) continue;
-
-        player.sendMessage({
-          rawtext: [
-            { translate: action === 1
-              ? "stonetombs.message.grave_expired_drop"
-              : "stonetombs.message.grave_expired_delete" },
-            { text: ` §e#${record.n || 0} §7| §f${record.x} ${record.y} ${record.z} §7| ` },
-            { translate: dimensionTranslationKey(record.d) }
-          ]
-        });
-        try { player.runCommand("playsound random.levelup @s ~~~ 0.9 0.65"); } catch {}
-
-        if (graveId) {
-          removeGraveRecord(player, graveId);
-          removeGraveKeysById(player, graveId);
-        }
-        break;
-      }
-
-      try {
-        grave.triggerEvent("new:entity_death");
-      } catch {}
+  const now = Date.now();
+  for (const id of DIMENSION_IDS) {
+    for (const grave of world.getDimension(id).getEntities({ type: GRAVE_TYPE })) {
+      removeExpiredGrave(grave, now);
     }
   }
 }
