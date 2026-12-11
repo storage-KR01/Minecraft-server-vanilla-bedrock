@@ -1,0 +1,17 @@
+[Unit]
+Description=Minecraft Bedrock Dedicated Server (Backend)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=forking
+User=minecraft
+Group=minecraft
+WorkingDirectory=/opt/minecraft-bedrock/server
+ExecStart=/usr/bin/tmux new-session -d -s mc-bds -c /opt/minecraft-bedrock/server 'LD_LIBRARY_PATH=. ./bedrock_server'
+ExecStop=/bin/sh -c '/usr/bin/tmux send-keys -t mc-bds "stop" Enter && for i in $(seq 1 20); do /usr/bin/tmux has-session -t mc-bds 2>/dev/null || exit 0; sleep 1; done'
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

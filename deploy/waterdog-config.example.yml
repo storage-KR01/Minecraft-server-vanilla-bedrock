@@ -1,0 +1,57 @@
+# Mẫu cấu hình WaterdogPE chuẩn (không chứa token bí mật)
+# Đối chiếu cấu trúc YAML thực tế của WaterdogPE + https://playit.gg/support/minecraft-bedrock-nethernet/
+
+listener:
+  motd: "§bEndstone Server"
+  sub_motd: "Minecraft Bedrock 26.65"
+  name: WaterdogPE
+  priorities:
+  - lobby1
+  host: 0.0.0.0:19132
+  transport: nethernet
+  max_players: 10
+  forced_hosts: {}
+  additional_ports: []
+  join_handler: DefaultJoinHandler
+  reconnect_handler: DefaultReconnectHandler
+
+servers:
+  lobby1:
+    address: 127.0.0.1:19142
+    public_address: 127.0.0.1:19142
+    server_type: bedrock
+
+network_settings:
+  enable_ipv6: false
+  max_user_mtu: 1400
+  max_downstream_mtu: 1400
+  connection_timeout: 15
+  login_timeout: 10
+
+nethernet:
+  webrtc_port: 19134
+  signaling:
+    mode: nxs
+    advertise_addresses: []
+    stun_discovery: true
+    nxs:
+      # Dán bearer token từ playit.gg (hoặc file:/opt/minecraft-bedrock/waterdog/nxs.token)
+      # KHÔNG commit token thật vào GitHub.
+      token: ''
+      # Thay bằng endpoint từ playit.gg -> Configuration help -> WaterdogPE
+      # (hoặc dùng https://agent.warden.cloud nếu dùng phương án miễn phí Playit UDP + Warden)
+      endpoint: https://agent.warden.cloud
+      advanced:
+        assisted_joins: false
+        connection_checks: true
+        deregister_on_shutdown: false
+
+upstream_encryption: true
+online_mode: true
+use_login_extras: true
+enable_edu_features: false
+enable_query: true
+prefer_fast_transfer: true
+inject_proxy_commands: true
+compression: zlib
+upstream_compression_level: 6

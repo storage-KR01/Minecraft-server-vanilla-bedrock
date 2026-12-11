@@ -1,0 +1,17 @@
+[Unit]
+Description=WaterdogPE Proxy for Minecraft Bedrock
+After=network-online.target minecraft-bds.service
+Requires=minecraft-bds.service
+
+[Service]
+Type=simple
+User=minecraft
+Group=minecraft
+WorkingDirectory=/opt/minecraft-bedrock/waterdog
+ExecStart=/usr/bin/java -Xms256M -Xmx1G -jar /opt/minecraft-bedrock/waterdog/Waterdog.jar
+ExecStop=/bin/kill -SIGTERM $MAINPID
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

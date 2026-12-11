@@ -24,13 +24,22 @@ premium_cache/
 worlds/**/db/LOCK
 /plugins/chunkize/coverage.json
 
-# Local backups
+# Local backups & bundles
 backups/
+*.tar.gz
+*.sha256
+*.bundle
 
-# Credentials
+# Credentials, keys, truststores & Waterdog secrets
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.jks
+cacerts
+waterdog/
+deploy/waterdog/
 
 # IDE
 .vscode/
