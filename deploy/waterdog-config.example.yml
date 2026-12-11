@@ -1,6 +1,4 @@
-# Mẫu cấu hình WaterdogPE khớp 100% với schema thực tế (config_version: 3) của Waterdog.jar
-# Đối chiếu: https://docs.waterdog.dev/waterdogpe-setup/nethernet-configuration
-#            https://playit.gg/support/minecraft-bedrock-nethernet/
+# Mẫu cấu hình WaterdogPE khớp schema thực tế (config_version: 3) của Waterdog.jar
 # KHÔNG điền hoặc commit token thật vào GitHub.
 
 listener:
@@ -10,7 +8,6 @@ listener:
   priorities:
   - lobby1
   host: 0.0.0.0:19132
-  # nethernet: cho client Bedrock 26.60+ | both: hỗ trợ đồng thời RakNet & NetherNet
   transport: nethernet
   max_players: 10
   forced_hosts: {}
@@ -40,10 +37,8 @@ network_settings:
   random_downstream_loopback_address: false
 
 nethernet:
-  # 0 tự chọn cổng theo listener/kế tiếp; hoặc cố định 19134 để forward qua UDP tunnel
   webrtc_port: 19134
   signaling:
-    # builtin | nxs | hybrid | plugin
     mode: nxs
     advertise_addresses: []
     stun_discovery: true
@@ -56,9 +51,9 @@ nethernet:
     nxs:
       # Dán bearer token từ playit.gg (hoặc file:/opt/minecraft-bedrock/waterdog/nxs.token)
       token: ''
-      # Thay bằng endpoint từ playit.gg -> Configuration help -> WaterdogPE
-      # (hoặc giữ https://agent.warden.cloud nếu dùng Warden NXS + Playit UDP tunnel)
-      endpoint: https://agent.warden.cloud
+      # Điền endpoint từ playit.gg -> Configuration help -> WaterdogPE
+      # (hoặc https://agent.warden.cloud nếu dùng Warden NXS + Playit UDP tunnel)
+      endpoint: ''
       advanced:
         assisted_joins: false
         connection_checks: true

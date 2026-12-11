@@ -13,10 +13,13 @@ Environment=LD_LIBRARY_PATH=/opt/minecraft-bedrock/server
 StandardInput=socket
 StandardOutput=journal
 StandardError=journal
-ExecStart=/usr/bin/flock -n /opt/minecraft-bedrock/server/.bds.lock /opt/minecraft-bedrock/server/bedrock_server
-ExecStop=/bin/sh -c 'printf "stop\n" > /run/minecraft-bds/stdin'
-TimeoutStopSec=30
-KillMode=process
+# Giữ khóa độc quyền trên .bds.lock bằng FD 9 rồi exec trực tiếp bedrock_server
+# để $MAINPID chính là tiến trình bedrock_server (không sinh tiến trình con mồ côi).
+ExecStart=/bin/bash -c 'exec 9>"/opt/minecraft-bedrock/server/.bds.lock"; flock -n 9 || exit 1; exec /opt/minecraft-bedrock/server/bedrock_server'
+# Gửi lệnh stop qua FIFO và đợi $MAINPID thoát hoàn toàn để LevelDB lưu sạch trước khi dừng.
+ExecStop=/bin/bash -c 'if [ -p /run/minecraft-bds/stdin ]; then printf "stop\n" > /run/minecraft-bds/stdin; fi; while [ -n "${MAINPID:-}" ] && kill -0 "$MAINPID" 2>/dev/null; do sleep 0.5; done'
+TimeoutStopSec=45
+KillMode=control-group
 Restart=on-failure
 RestartSec=10
 

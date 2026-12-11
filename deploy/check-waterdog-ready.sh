@@ -19,9 +19,13 @@ nxs = sig.get("nxs") or {}
 token = str(nxs.get("token") or "").strip()
 endpoint = str(nxs.get("endpoint") or "").strip()
 
-if mode in ("nxs", "hybrid") and not token and "warden.cloud" not in endpoint:
-    print("nethernet.signaling.nxs.token đang trống — hãy dán token từ playit.gg trước khi bật service.", file=sys.stderr)
-    sys.exit(78)
+if mode in ("nxs", "hybrid"):
+    if not endpoint.startswith("https://"):
+        print("nethernet.signaling.nxs.endpoint chưa được cấu hình hợp lệ (https://...).", file=sys.stderr)
+        sys.exit(78)
+    if not token and "warden.cloud" not in endpoint:
+        print("nethernet.signaling.nxs.token đang trống — hãy dán token từ playit.gg trước khi bật service.", file=sys.stderr)
+        sys.exit(78)
 
 if not data.get("online_mode", False):
     print("Cảnh báo bảo mật: online_mode phải được bật (true) trên WaterdogPE.", file=sys.stderr)
