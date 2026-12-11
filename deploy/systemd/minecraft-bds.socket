@@ -1,0 +1,12 @@
+[Unit]
+Description=Minecraft Bedrock Dedicated Server stdin FIFO
+
+[Socket]
+ListenFIFO=/run/minecraft-bds/stdin
+SocketUser=minecraft
+SocketGroup=minecraft
+SocketMode=0660
+RemoveOnStop=true
+
+[Install]
+WantedBy=sockets.target

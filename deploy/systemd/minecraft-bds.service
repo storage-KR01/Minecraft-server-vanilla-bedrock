@@ -1,15 +1,22 @@
 [Unit]
-Description=Minecraft Bedrock Dedicated Server (Backend)
-After=network-online.target
+Description=Minecraft Bedrock Dedicated Server (Backend 127.0.0.1:19142)
+After=network-online.target minecraft-bds.socket
 Wants=network-online.target
+Requires=minecraft-bds.socket
 
 [Service]
-Type=forking
+Type=simple
 User=minecraft
 Group=minecraft
 WorkingDirectory=/opt/minecraft-bedrock/server
-ExecStart=/usr/bin/tmux new-session -d -s mc-bds -c /opt/minecraft-bedrock/server 'LD_LIBRARY_PATH=. ./bedrock_server'
-ExecStop=/bin/sh -c '/usr/bin/tmux send-keys -t mc-bds "stop" Enter && for i in $(seq 1 20); do /usr/bin/tmux has-session -t mc-bds 2>/dev/null || exit 0; sleep 1; done'
+Environment=LD_LIBRARY_PATH=/opt/minecraft-bedrock/server
+StandardInput=socket
+StandardOutput=journal
+StandardError=journal
+ExecStart=/usr/bin/flock -n /opt/minecraft-bedrock/server/.bds.lock /opt/minecraft-bedrock/server/bedrock_server
+ExecStop=/bin/sh -c 'printf "stop\n" > /run/minecraft-bds/stdin'
+TimeoutStopSec=30
+KillMode=process
 Restart=on-failure
 RestartSec=10
 

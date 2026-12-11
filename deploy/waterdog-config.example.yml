@@ -1,5 +1,7 @@
-# Mẫu cấu hình WaterdogPE chuẩn (không chứa token bí mật)
-# Đối chiếu cấu trúc YAML thực tế của WaterdogPE + https://playit.gg/support/minecraft-bedrock-nethernet/
+# Mẫu cấu hình WaterdogPE khớp 100% với schema thực tế (config_version: 3) của Waterdog.jar
+# Đối chiếu: https://docs.waterdog.dev/waterdogpe-setup/nethernet-configuration
+#            https://playit.gg/support/minecraft-bedrock-nethernet/
+# KHÔNG điền hoặc commit token thật vào GitHub.
 
 listener:
   motd: "§bEndstone Server"
@@ -8,6 +10,7 @@ listener:
   priorities:
   - lobby1
   host: 0.0.0.0:19132
+  # nethernet: cho client Bedrock 26.60+ | both: hỗ trợ đồng thời RakNet & NetherNet
   transport: nethernet
   max_players: 10
   forced_hosts: {}
@@ -26,32 +29,69 @@ network_settings:
   max_user_mtu: 1400
   max_downstream_mtu: 1400
   connection_timeout: 15
+  connection_throttle_time: 1000
+  connection_throttle: 5
+  login_throttle: 2
+  enable_cookies: true
+  proxy_protocol_whitelisted_ips: []
+  webrtc_proxy_protocol_relays: []
+  error_timeout: 15
   login_timeout: 10
+  random_downstream_loopback_address: false
 
 nethernet:
+  # 0 tự chọn cổng theo listener/kế tiếp; hoặc cố định 19134 để forward qua UDP tunnel
   webrtc_port: 19134
   signaling:
+    # builtin | nxs | hybrid | plugin
     mode: nxs
     advertise_addresses: []
     stun_discovery: true
+    trusted_proxies: []
+    builtin:
+      https:
+        certificate: ''
+        private_key: ''
+        password: ''
     nxs:
       # Dán bearer token từ playit.gg (hoặc file:/opt/minecraft-bedrock/waterdog/nxs.token)
-      # KHÔNG commit token thật vào GitHub.
       token: ''
       # Thay bằng endpoint từ playit.gg -> Configuration help -> WaterdogPE
-      # (hoặc dùng https://agent.warden.cloud nếu dùng phương án miễn phí Playit UDP + Warden)
+      # (hoặc giữ https://agent.warden.cloud nếu dùng Warden NXS + Playit UDP tunnel)
       endpoint: https://agent.warden.cloud
       advanced:
         assisted_joins: false
         connection_checks: true
+        location: {}
         deregister_on_shutdown: false
+  identity_file: nethernet/identity.pem
 
+permissions: {}
+permissions_default:
+- waterdog.command.help
+- waterdog.command.info
+- waterdog.command.me
+
+enable_debug: false
 upstream_encryption: true
 online_mode: true
 use_login_extras: true
-enable_edu_features: false
+replace_username_spaces: false
 enable_query: true
 prefer_fast_transfer: true
 inject_proxy_commands: true
 compression: zlib
 upstream_compression_level: 6
+downstream_compression_level: 2
+enable_edu_features: false
+enable_packs: true
+overwrite_client_packs: false
+force_server_packs: false
+pack_cache_size: 16
+pack_cdn_urls: []
+disable_cdn_for: []
+force_disable_vibrant_visuals: false
+default_idle_threads: -1
+enable_statistics: false
+enable_error_reporting: false
+config_version: 3
